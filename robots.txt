@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baliness81.com/salon-de-dari/sitemap.xml
