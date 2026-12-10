@@ -1,0 +1,87 @@
+:root{
+  --ink:#1d2a24;
+  --deep:#0f1e18;
+  --cream:#f4efe4;
+  --paper:#fbf9f4;
+  --line:#dcd5c6;
+  --accent:#6d7f5f;
+  --muted:#5d6a62;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  font-size:17px;
+  line-height:1.75;
+  word-break:keep-all;
+}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+
+/* header */
+.site-header{
+  background:var(--deep);color:var(--cream);
+  padding:16px 0;
+  position:sticky;top:0;z-index:20;
+}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.2}
+.brand b{font-family:Georgia,"Times New Roman",serif;font-size:20px;letter-spacing:.34em;font-weight:600}
+.brand span{font-size:11px;letter-spacing:.22em;color:#c8d0c4;margin-top:4px}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.nav a{text-decoration:none;color:#e6e2d6;padding:4px 0;border-bottom:1px solid transparent}
+.nav a:hover,.nav a:focus{border-bottom-color:var(--cream)}
+.nav a.on{border-bottom-color:var(--cream);color:#fff}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#12251d 0%,#1d3529 55%,#2a4234 100%);color:var(--cream);padding:72px 0 64px}
+.hero .eyebrow{font-size:12px;letter-spacing:.28em;color:#bcc9b8;margin:0 0 14px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(30px,5vw,46px);line-height:1.28;margin:0 0 18px;letter-spacing:-.01em}
+.hero p{max-width:640px;margin:0 0 26px;color:#e4e7dc;font-size:17px}
+.btnrow{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-size:15px;border:1px solid var(--cream);color:var(--cream)}
+.btn:hover{background:var(--cream);color:var(--deep)}
+.btn.solid{background:var(--cream);color:var(--deep)}
+.btn.solid:hover{background:#fff}
+
+/* sections */
+section{padding:56px 0}
+section.alt{background:#f3efe6}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(24px,3.4vw,32px);font-weight:600;margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:19px;margin:28px 0 8px}
+.lead{color:var(--muted);max-width:720px;margin:0 0 30px}
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin-top:0}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card .tag{display:inline-block;font-size:11px;letter-spacing:.16em;color:var(--accent);border:1px solid #cfd6c6;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:9px 0;border-bottom:1px solid #eceae2;color:var(--muted)}
+ul.clean li strong{color:var(--ink)}
+dl.facts{margin:0;border-top:1px solid var(--line)}
+dl.facts div{display:flex;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+dl.facts dt{flex:0 0 118px;color:var(--muted);font-size:15px}
+dl.facts dd{margin:0;flex:1 1 auto;font-size:16px}
+.note{background:#f6f2e8;border-left:3px solid var(--accent);padding:14px 18px;font-size:15px;color:#4d5a52;border-radius:0 8px 8px 0}
+.faq-q{font-weight:600;margin:26px 0 6px}
+.faq-a{margin:0;color:var(--muted)}
+.footer{background:var(--deep);color:#c9d1c6;padding:44px 0 34px;font-size:14px}
+.footer a{color:#e8e4d8;text-decoration:none;border-bottom:1px solid #3f5347}
+.footer .cols{display:grid;gap:28px}
+@media(min-width:760px){.footer .cols{grid-template-columns:1.4fr 1fr 1fr}}
+.footer h4{color:#fff;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin:6px 0}
+.footer .fine{margin-top:30px;padding-top:20px;border-top:1px solid #2a3b31;color:#93a194;font-size:12.5px;line-height:1.7}
+.breadcrumb{font-size:13px;color:var(--muted);padding:18px 0 0}
+.breadcrumb a{text-decoration:none}
+.pagehead{background:#12251d;color:var(--cream);padding:54px 0 46px}
+.pagehead h1{font-family:Georgia,serif;font-weight:600;font-size:clamp(26px,4vw,38px);margin:0 0 12px}
+.pagehead p{margin:0;color:#d7dccf;max-width:700px}
