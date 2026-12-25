@@ -28,6 +28,20 @@ table.compare thead th{background:#12251d;color:var(--cream);font-weight:600}
 table.compare tbody th{width:136px;background:#f6f2e8;color:var(--ink);font-weight:600}
 table.compare td{color:var(--muted)}
 table.compare tbody tr:last-child th,table.compare tbody tr:last-child td{border-bottom:0}
+@media(max-width:640px){
+  .compare-wrap{overflow:visible}
+  table.compare{min-width:0;border:0;background:transparent;border-radius:0;font-size:15.5px}
+  table.compare thead{display:none}
+  table.compare tbody,table.compare tr,table.compare th,table.compare td{display:block;width:auto}
+  table.compare tbody tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+  table.compare tbody tr:last-child{margin-bottom:0}
+  table.compare tbody th{width:auto;background:transparent;padding:0 0 8px;border-bottom:1px solid var(--line);margin-bottom:8px}
+  table.compare td{border:0;padding:4px 0}
+  table.compare tbody tr:last-child th{border-bottom:1px solid var(--line)}
+  table.compare td::before{display:block;font-size:12px;letter-spacing:.06em;color:var(--accent);font-weight:600;margin-bottom:2px}
+  table.compare td:nth-of-type(1)::before{content:"슬링 파동 케어"}
+  table.compare td:nth-of-type(2)::before{content:"온열·스트레칭 케어"}
+}
 .section-kicker{font-size:12px;letter-spacing:.2em;color:var(--accent);margin:0 0 8px}
 .cta-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px}
 .cta-box p{margin:0 0 16px;color:var(--muted)}
