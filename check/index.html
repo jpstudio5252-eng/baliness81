@@ -50,6 +50,20 @@
     --c-cheek: #A98249;
     --c-lip: #B05A5A;
     --c-jaw: #5A6B4D;
+    /* 고민 버튼 3단 고대비 색상: 미선택 / 직접 선택 / AI 자동 감지 */
+    --cb-bg: #F4F1EC;
+    --cb-fg: #5E544C;
+    --cb-border: #DFD7CC;
+    --cb-on-bg: #2A211C;
+    --cb-on-fg: #FFFFFF;
+    --cb-on-border: #2A211C;
+    --cb-auto-bg: #9B3B2B;
+    --cb-auto-fg: #FFFFFF;
+    --cb-auto-border: #7A2B1E;
+    --auto-chip-bg: #9B3B2B;
+    --auto-chip-fg: #FFFFFF;
+    --auto-chip-on-bg: #F7E3BE;
+    --auto-chip-on-fg: #5E2216;
     --serif: 'Baliness Serif', 'Noto Serif KR', 'Noto Serif CJK KR', Georgia, serif;
     --sans: 'Pretendard', 'Baliness Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
   }
@@ -75,6 +89,17 @@
       --c-cheek: #D4B07A;
       --c-lip: #D98B8B;
       --c-jaw: #93A886;
+      --cb-bg: #26201C;
+      --cb-fg: #E9E0D4;
+      --cb-border: #4A3D32;
+      --cb-on-bg: #D4B07A;
+      --cb-on-fg: #1B1512;
+      --cb-on-border: #D4B07A;
+      --cb-auto-bg: #C24B38;
+      --cb-auto-fg: #FFFFFF;
+      --cb-auto-border: #8F3324;
+      --auto-chip-bg: #C24B38;
+      --auto-chip-fg: #FFFFFF;
     }
   }
   * { box-sizing: border-box; }
@@ -240,17 +265,40 @@
   .concern-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
   @media (min-width: 600px) { .concern-grid { grid-template-columns: repeat(3, 1fr); } }
   .concern-btn {
-    background: var(--fill); color: var(--text); border-radius: 13px; padding: 10px 12px;
+    background: var(--cb-bg); color: var(--cb-fg); border-radius: 13px; padding: 10px 12px;
     text-align: left; min-height: 50px; font-size: 13px; font-weight: 600; line-height: 1.35;
-    border: 1.5px solid transparent;
+    border: 1px solid var(--cb-border);
   }
-  .concern-btn.on { background: var(--gold-bg); border-color: var(--gold); color: var(--text); }
+  .concern-btn.on {
+    background: var(--cb-on-bg); border-color: var(--cb-on-border); color: var(--cb-on-fg); font-weight: 800;
+  }
+  .concern-btn.on.auto-picked { background: var(--cb-auto-bg); border-color: var(--cb-auto-border); color: var(--cb-auto-fg); }
+  .pick-check {
+    display: inline-flex; align-items: center; justify-content: center; vertical-align: -2px;
+    width: 16px; height: 16px; margin-right: 5px; border-radius: 999px;
+    font-size: 11px; font-weight: 800; line-height: 1; letter-spacing: 0;
+    background: var(--cb-on-fg); color: var(--cb-on-bg);
+  }
+  .concern-btn.on.auto-picked .pick-check { background: var(--cb-auto-fg); color: var(--cb-auto-bg); }
   .auto-chip {
     display: inline-block; vertical-align: middle; margin-left: 6px; padding: 1px 6px;
     border-radius: 999px; font-size: 10px; font-weight: 700; letter-spacing: .02em;
-    background: var(--gold); color: var(--card); white-space: nowrap;
+    background: var(--auto-chip-bg); color: var(--auto-chip-fg); white-space: nowrap;
   }
-  .analysis-card.auto-hint { box-shadow: inset 0 0 0 1.5px var(--gold); }
+  .concern-btn.on.auto-picked .auto-chip {
+    background: var(--auto-chip-on-bg); color: var(--auto-chip-on-fg);
+    font-weight: 800; box-shadow: inset 0 0 0 1px rgba(94,34,22,.35);
+  }
+  .concern-legend {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px;
+    margin: -2px 0 10px; font-size: 11.5px; font-weight: 600; color: var(--quiet); line-height: 1.4;
+  }
+  .concern-legend span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .cl-dot { display: inline-block; width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; border: 1px solid transparent; }
+  .cl-auto { background: var(--cb-auto-bg); border-color: var(--cb-auto-border); }
+  .cl-on { background: var(--cb-on-bg); border-color: var(--cb-on-border); }
+  .cl-off { background: var(--cb-border); }
+  .analysis-card.auto-hint { box-shadow: inset 0 0 0 1.5px var(--cb-auto-bg); }
 
   .analysis-card { background: var(--fill); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
   .analysis-card .title { font-size: 14px; font-weight: 700; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
@@ -1457,7 +1505,7 @@ function renderConcernGroup(list) {
         list.filter(c => c.group === g).map(c => {
           const on = selectedConcerns.includes(c.id);
           const isAuto = autoIds.includes(c.id) && on;
-          return '<button class="concern-btn ' + (on ? 'on' : '') + '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="toggleConcern(\'' + c.id + '\')">' + c.label + (isAuto ? '<span class="auto-chip">자동</span>' : '') + '</button>';
+          return '<button class="concern-btn' + (on ? ' on' : '') + (isAuto ? ' auto-picked' : '') + '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="toggleConcern(\'' + c.id + '\')">' + (on ? '<span class="pick-check" aria-hidden="true">✓</span>' : '') + c.label + (isAuto ? '<span class="auto-chip">자동</span>' : '') + '</button>';
         }).join('') +
       '</div>' +
     '</div>'
@@ -1468,6 +1516,11 @@ function renderConcerns() {
   document.getElementById('concernGroups').innerHTML =
     '<div class="chip-section-title">얼굴 고민 · 12가지</div>' +
     '<p class="chip-section-note">사진을 올리면 자동 측정 결과에 해당하는 고민이 <b>자동</b>으로 체크돼요. 눌러서 해제하거나 다른 고민을 더할 수 있어요.</p>' +
+    '<div class="concern-legend" aria-label="고민 버튼 색상 안내">' +
+      '<span><i class="cl-dot cl-auto"></i>AI 자동 감지</span>' +
+      '<span><i class="cl-dot cl-on"></i>직접 선택</span>' +
+      '<span><i class="cl-dot cl-off"></i>미선택</span>' +
+    '</div>' +
     renderConcernGroup(CONCERNS) +
     '<div class="chip-section-title" style="margin-top:14px">전신 고민 · 6가지</div>' +
     renderConcernGroup(BODY_CONCERNS);
