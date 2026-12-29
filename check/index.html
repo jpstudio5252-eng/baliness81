@@ -171,15 +171,17 @@
   }
 
   .tabs {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
-    background: var(--card); border-radius: 16px; padding: 5px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px;
+    background: var(--card); border-radius: 16px; padding: 4px;
     border: 1px solid var(--line);
   }
   .tab {
     background: transparent; color: var(--quiet); border-radius: 11px;
-    min-height: 44px; font-size: 13px; font-weight: 600; padding: 0 6px;
+    min-height: 44px; font-size: 12px; font-weight: 600; padding: 0 4px;
+    white-space: nowrap; min-width: 0; letter-spacing: -0.01em;
   }
   .tab.active { background: var(--key); color: var(--on-key); }
+  @media (max-width: 359px) { .tab { font-size: 11px; padding: 0 2px; } }
 
   .card {
     background: var(--card); border-radius: 18px; padding: 16px;
@@ -452,6 +454,142 @@
   .hist-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .hist-del { background: transparent; color: var(--quiet); min-height: 32px; padding: 0 8px; font-size: 12px; }
 
+  /* 4. 전후 비교 · 장기 변화 타임라인 (IndexedDB · 이 기기 브라우저에만 저장) */
+  input[type="date"], select {
+    width: 100%; min-height: 44px; background: var(--fill); color: var(--text);
+    border-radius: 12px; padding: 10px 12px; font-family: inherit; font-size: 14px; border: none;
+  }
+  input[type="date"] { appearance: auto; -webkit-appearance: auto; }
+  select { appearance: auto; -webkit-appearance: auto; cursor: pointer; padding-right: 30px; }
+  input[type="date"]:focus, select:focus { box-shadow: 0 0 0 2px var(--gold); outline: none; }
+  .sub-inline { font-size: 11.5px; font-weight: 600; color: var(--quiet); }
+  .tl-form { display: flex; flex-direction: column; gap: 10px; }
+  .tl-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .tl-label { font-size: 12px; font-weight: 700; color: var(--quiet); display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .tl-optional { font-weight: 500; font-size: 11px; }
+  .tl-two { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 600px) { .tl-two { grid-template-columns: 1fr 1.5fr; } }
+  .tl-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tl-chip {
+    background: var(--cb-bg); color: var(--cb-fg); border: 1px solid var(--cb-border);
+    border-radius: 999px; min-height: 36px; height: 36px; padding: 0 12px;
+    font-size: 12.5px; font-weight: 700; white-space: nowrap;
+  }
+  .tl-chip.active { background: var(--cb-on-bg); color: var(--cb-on-fg); border-color: var(--cb-on-border); font-weight: 800; }
+  .tl-check {
+    display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; line-height: 1.5;
+    color: var(--text); cursor: pointer; font-weight: 600;
+  }
+  .tl-check input[type="checkbox"] {
+    appearance: auto; -webkit-appearance: auto; width: 18px; height: 18px; margin: 1px 0 0;
+    accent-color: var(--gold); flex-shrink: 0; cursor: pointer;
+  }
+  .tl-current { background: var(--fill); border-radius: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.6; color: var(--text); }
+  .tl-current b { font-weight: 700; }
+  .tl-current .tl-warn { color: var(--warn); font-weight: 600; }
+  .tl-save-btn { width: 100%; min-height: 48px; font-size: 14px; }
+  .tl-save-btn:disabled { opacity: .6; }
+  .tl-privacy-note { background: var(--fill); color: var(--quiet); border-radius: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.55; }
+  .cust-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cust-chip {
+    background: var(--fill); color: var(--text); border: 1px solid var(--line); border-radius: 999px;
+    min-height: 40px; height: 40px; padding: 0 12px; font-size: 13px; font-weight: 700;
+    display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  }
+  .cust-chip.active { background: var(--key); color: var(--on-key); border-color: var(--key); }
+  .cust-badge { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--card); color: var(--gold); }
+  .cust-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .cust-del {
+    background: transparent; border: 1px solid var(--line); color: var(--warn);
+    min-height: 36px; height: 36px; padding: 0 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  }
+  .cust-del:hover, .cust-del:focus-visible { border-color: var(--warn); }
+  .ba-selectors { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 600px) { .ba-selectors { grid-template-columns: 1fr 1fr; } }
+  .ba-sel { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .ba-sel-tag { font-size: 11.5px; font-weight: 800; letter-spacing: .02em; }
+  .ba-sel-tag.a { color: var(--quiet); }
+  .ba-sel-tag.b { color: var(--gold); }
+  .ba-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: start; }
+  .ba-side { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .ba-photo {
+    position: relative; border-radius: 14px; overflow: hidden; background: var(--fill);
+    border: 1px solid var(--line); aspect-ratio: 4 / 5;
+  }
+  .ba-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .ba-noimg {
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 6px; text-align: center; padding: 12px; color: var(--quiet); font-size: 11.5px; line-height: 1.45;
+  }
+  .ba-noimg span { font-weight: 700; font-size: 13px; color: var(--text); }
+  .ba-ov-tag {
+    position: absolute; left: 8px; top: 8px; max-width: calc(100% - 16px);
+    background: rgba(26,20,16,.78); color: #F7F1E6; font-size: 11px; font-weight: 700;
+    padding: 4px 8px; border-radius: 999px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .ba-ov-tag.b { background: rgba(143,106,51,.94); }
+  .ba-ov-date {
+    position: absolute; left: 8px; bottom: 8px; background: rgba(26,20,16,.74); color: #F7F1E6;
+    font-size: 10.5px; font-weight: 600; padding: 3px 7px; border-radius: 999px; line-height: 1.3;
+  }
+  .ba-cap { display: flex; flex-direction: column; gap: 2px; font-size: 11.5px; color: var(--quiet); line-height: 1.4; min-width: 0; }
+  .ba-cap b { font-size: 12.5px; color: var(--text); }
+  .ba-cap span { overflow-wrap: anywhere; }
+  .ba-hint { margin: 0; }
+  .cmp-title { margin: 4px 0 0; font-size: 14px; font-weight: 800; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .cmp-title span { font-size: 11.5px; font-weight: 600; color: var(--quiet); }
+  .cmp-list { display: flex; flex-direction: column; gap: 8px; }
+  .cmp-item {
+    background: var(--fill); border-radius: 12px; padding: 10px 12px;
+    display: flex; flex-direction: column; gap: 5px; border-left: 3px solid var(--line);
+  }
+  .cmp-item.down { border-left-color: var(--ok); }
+  .cmp-item.up { border-left-color: var(--warn); }
+  .cmp-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .cmp-name { font-size: 12.5px; font-weight: 700; color: var(--text); display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+  .cmp-diff { font-size: 12px; font-weight: 800; border-radius: 999px; padding: 3px 9px; white-space: nowrap; }
+  .cmp-diff.down { color: var(--ok); background: var(--ok-bg); }
+  .cmp-diff.up { color: var(--warn); background: var(--warn-bg); }
+  .cmp-diff.same { color: var(--quiet); background: var(--card); }
+  .cmp-vals { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 12.5px; color: var(--quiet); }
+  .cmp-vals b { color: var(--text); font-size: 14px; font-weight: 800; }
+  .cmp-arrow { color: var(--gold); font-weight: 800; }
+  .cmp-word { font-size: 11.5px; font-weight: 700; margin-left: 2px; }
+  .cmp-word.down { color: var(--ok); }
+  .cmp-word.up { color: var(--warn); }
+  .cmp-word.same { color: var(--quiet); }
+  .cmp-note { margin: 0; font-size: 11.5px; color: var(--quiet); line-height: 1.55; }
+  .tl-card {
+    display: flex; gap: 10px; background: var(--fill); border-radius: 14px; padding: 10px;
+    align-items: flex-start; border: 1px solid var(--line); min-width: 0;
+  }
+  .tl-thumb {
+    width: 72px; height: 90px; border-radius: 10px; overflow: hidden; background: var(--card);
+    flex-shrink: 0; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line);
+  }
+  .tl-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tl-thumb-empty { font-size: 10.5px; color: var(--quiet); text-align: center; line-height: 1.35; }
+  .tl-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+  .tl-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .tl-round {
+    font-size: 12px; font-weight: 800; background: var(--cb-on-bg); color: var(--cb-on-fg);
+    border-radius: 999px; padding: 3px 9px; line-height: 1.3;
+  }
+  .tl-date { font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .tl-nophoto { font-size: 11px; color: var(--quiet); background: var(--card); border-radius: 999px; padding: 2px 7px; }
+  .tl-metrics { font-size: 11.5px; color: var(--text); line-height: 1.55; }
+  .tl-memo { font-size: 12px; color: var(--quiet); line-height: 1.5; background: var(--card); border-radius: 8px; padding: 6px 8px; overflow-wrap: anywhere; }
+  .tl-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+  .tl-view-btn {
+    min-height: 36px; height: 36px; font-size: 11.5px; padding: 0 10px;
+    background: var(--key); color: var(--on-key); border-radius: 10px;
+  }
+  .tl-del-btn {
+    min-height: 36px; height: 36px; font-size: 11.5px; padding: 0 10px;
+    background: transparent; color: var(--quiet); border: 1px solid var(--line); border-radius: 10px;
+  }
+  .tl-empty { font-size: 13px; color: var(--quiet); line-height: 1.6; margin: 0; }
+
   .pagefoot { padding: 16px 4px 8px; font-size: 12px; color: var(--quiet); line-height: 1.6; display: flex; flex-direction: column; gap: 4px; }
   .pagefoot a { color: var(--gold); text-decoration: none; font-weight: 600; }
   @media (max-width: 420px) {
@@ -478,15 +616,16 @@
         <h1>나의 균형 상태 체크하기</h1>
         <p class="hero-sub">얼굴 정면 사진을 올리면 AI가 478개 기준점으로 좌우 기울기와 높은 쪽을 자동으로 측정하고, 전신 정면 사진으로 귀·어깨·골반·무릎 균형을 확인하는 무료 셀프 체크 도구입니다.</p>
       </div>
-      <span class="priv-pill">사진 저장 안 함 · 서버 전송 없음</span>
+      <span class="priv-pill">서버 전송 없음 · 저장은 이 기기만</span>
     </div>
-    <p class="privacy-line">올린 사진은 이 기기 브라우저 화면에서만 열리며, 서버로 전송되거나 어디에도 저장되지 않습니다. AI 기준점 분석도 브라우저 안에서만 계산됩니다.</p>
+    <p class="privacy-line">올린 사진은 이 기기 브라우저 화면에서만 열리고 분석되며, 서버로 전송·저장되지 않습니다. ‘4. 전후 비교’에서 저장을 누른 경우에만 측정 수치와 작은 사진 썸네일이 이 기기 브라우저(IndexedDB) 안에 보관됩니다.</p>
   </section>
 
-  <nav class="tabs" aria-label="체크 단계">
-    <button class="tab active" data-tab="measure" onclick="switchTab('measure')">1. 사진 · 측정</button>
-    <button class="tab" data-tab="concern" onclick="switchTab('concern')">2. 고민 · 근육</button>
-    <button class="tab" data-tab="report" onclick="switchTab('report')">3. 리포트 · 기록</button>
+  <nav class="tabs" aria-label="체크 단계" role="tablist">
+    <button class="tab active" data-tab="measure" role="tab" aria-selected="true" onclick="switchTab('measure')">1. 사진 · 측정</button>
+    <button class="tab" data-tab="concern" role="tab" aria-selected="false" onclick="switchTab('concern')">2. 고민 · 근육</button>
+    <button class="tab" data-tab="report" role="tab" aria-selected="false" onclick="switchTab('report')">3. 리포트</button>
+    <button class="tab" data-tab="compare" role="tab" aria-selected="false" onclick="switchTab('compare')">4. 전후 비교</button>
   </nav>
 
   <!-- TAB 1 -->
@@ -580,6 +719,13 @@
       <p class="v-actions-note">사진은 저장하지 않고, 수치 · 선택 고민 · 메모만 이 기기 브라우저 안에 보관해요.</p>
     </section>
 
+    <div class="card" id="tlSaveCardReport">
+      <h2>전후 비교 타임라인에 저장 <span class="sub-inline">고객별 관리 전 ↔ 관리 후 장기 변화</span></h2>
+      <p class="sub">지금 측정한 AI 478점 수치와 얼굴 사진 썸네일을 고객별 타임라인에 바로 저장해요. 저장한 기록은 <b>4. 전후 비교</b> 탭에서 나란히 비교할 수 있어요.</p>
+      <div id="tlForm-report"></div>
+      <div class="tl-privacy-note">사진과 기록은 이 기기 브라우저 안에만 저장되며 서버로 전송되지 않습니다. 다른 기기와 자동 동기화되지 않으며, 브라우저 데이터를 지우면 함께 삭제됩니다.</div>
+    </div>
+
     <div class="card">
       <h2>회원 전달용 요약 리포트 <span style="font-size:12px; color:var(--quiet); font-weight:500;">카톡 전송용 텍스트</span></h2>
       <details class="report-details" id="reportDetails">
@@ -616,6 +762,29 @@
     </div>
   </section>
 
+  <!-- TAB 4 -->
+  <section id="panel-compare" style="display:none; flex-direction:column; gap:12px;">
+    <div class="card" id="tlSaveCardCompare">
+      <h2>현재 측정 결과를 타임라인에 저장 <span class="sub-inline">원클릭 · 서버 전송 없음</span></h2>
+      <p class="sub">고객명과 회차 라벨을 고르고 저장을 누르면, 지금 측정한 AI 478점 수치와 사진 썸네일이 이 고객의 타임라인에 쌓여요. 회차 라벨은 <b>관리 전 / 1회 후 / 1주 후 / 1개월 후 …</b> 중에 고르거나 직접 적을 수 있어요.</p>
+      <div id="tlForm-compare"></div>
+      <div class="tl-privacy-note">사진과 기록은 이 기기 브라우저 안에만 저장되며 서버로 전송되지 않습니다. 다른 기기와 자동 동기화되지 않으며, 브라우저 데이터를 지우면 함께 삭제됩니다.</div>
+    </div>
+
+    <div class="card" id="tlCustomerCard">
+      <h2>고객별 전후 비교 <span id="tlSummary" class="sub-inline"></span></h2>
+      <div id="customerPicker" style="display:flex;flex-direction:column;gap:8px;"></div>
+      <div id="compareStage" style="display:flex;flex-direction:column;gap:10px;"></div>
+      <div id="compareTable" style="display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+
+    <div class="card" id="tlListCard">
+      <h2>전체 변화 타임라인 <span id="tlListFor" class="sub-inline"></span></h2>
+      <div id="timelineList" style="display:flex;flex-direction:column;gap:10px;"></div>
+      <p class="sub">수치는 촬영 각도·표정·조명에 따라 달라질 수 있어요. 변화 추이를 참고하는 용도로 봐 주세요.</p>
+    </div>
+  </section>
+
   <footer class="pagefoot">
     <span>발리너스 BALINESS · 용산 본점 · 이태원점(2027년 2월 22일 오픈 예정)</span>
     <span>이 페이지는 무료 비의료 웰니스 참고 도구이며, <a href="/">baliness81.com 홈</a>에서 발리너스 안내를 볼 수 있습니다.</span>
@@ -643,7 +812,7 @@ const SLOTS = {
   neutral: {
     label: '무표정 정면', kind: 'face', parts: FACE_PARTS,
     emptyTitle: '얼굴 정면 사진을 올려 주세요',
-    emptyHelp: '① 고개를 반듯하게 정면으로 두고 눈높이에서 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    emptyHelp: '① 고개를 반듯하게 정면으로 두고 눈높이에서 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 서버로 전송되지 않고 이 기기 브라우저에서만 열려요. ‘4. 전후 비교’에 저장할 때만 작은 썸네일로 이 기기에 함께 보관돼요.',
     guide: '점을 손가락으로 끌어서 양쪽 <b>눈꼬리 · 광대/볼 · 입꼬리 · 턱선</b> 위에 놓아 보세요. 얼굴이 한쪽에 치우쳐 있으면 <b>자동 맞춤</b>을 누르거나 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 격자 중앙에 맞춰 주세요.',
     autoGuide: 'AI가 얼굴 기준점 478개를 찾아 <b>눈꼬리 · 눈썹 · 광대·볼 · 입꼬리 · 턱 끝</b>을 자동으로 측정했어요. 필요하면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 사진 위치만 다듬을 수 있어요.',
     upload: '사진 선택 / 촬영',
@@ -652,7 +821,7 @@ const SLOTS = {
   smile: {
     label: '웃기 · 표정 정면', kind: 'face', parts: FACE_PARTS,
     emptyTitle: '웃는 얼굴 정면 사진을 올려 주세요',
-    emptyHelp: '① 무표정 사진과 같은 자리에서, 같은 각도로 자연스럽게 웃으며 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    emptyHelp: '① 무표정 사진과 같은 자리에서, 같은 각도로 자연스럽게 웃으며 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 서버로 전송되지 않고 이 기기 브라우저에서만 열려요. ‘4. 전후 비교’에 저장할 때만 작은 썸네일로 이 기기에 함께 보관돼요.',
     guide: '점을 손가락으로 끌어서 양쪽 <b>눈꼬리 · 광대/볼 · 입꼬리 · 턱선</b> 위에 놓아 보세요. 무표정 사진과 비교하면 표정이 움직일 때 차이가 커지는 부위를 찾기 쉬워요.',
     autoGuide: 'AI가 얼굴 기준점 478개로 <b>웃는 표정</b>의 좌우 기울기를 자동 측정했어요. 무표정 사진 결과와 비교해 보세요. 필요하면 아래 슬라이더로 사진 위치만 다듬을 수 있어요.',
     upload: '사진 선택 / 촬영',
@@ -661,7 +830,7 @@ const SLOTS = {
   body: {
     label: '전신 정면', kind: 'body', parts: BODY_PARTS,
     emptyTitle: '전신 정면 사진을 올려 주세요',
-    emptyHelp: '① 머리부터 발목까지 모두 나오게, 정면을 보고 반듯하게 서 주세요.<br>② 팔은 몸 옆에 편히 두고, 카메라는 허리 높이에서 정면으로 맞춰 주세요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    emptyHelp: '① 머리부터 발목까지 모두 나오게, 정면을 보고 반듯하게 서 주세요.<br>② 팔은 몸 옆에 편히 두고, 카메라는 허리 높이에서 정면으로 맞춰 주세요.<br>③ 올린 사진은 서버로 전송되지 않고 이 기기 브라우저에서만 열려요. ‘4. 전후 비교’에 저장할 때만 작은 썸네일로 이 기기에 함께 보관돼요.',
     guide: '점을 손가락으로 끌어서 양쪽 <b>귀 · 어깨 · 골반 · 무릎</b> 위에 놓아 보세요. 전신이 한쪽에 치우쳐 있으면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 중앙선에 맞춰 주세요.',
     autoGuide: '점을 손가락으로 끌어서 양쪽 <b>귀 · 어깨 · 골반 · 무릎</b> 위에 놓아 보세요. 전신이 한쪽에 치우쳐 있으면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 중앙선에 맞춰 주세요.',
     upload: '사진 선택 / 촬영',
@@ -893,10 +1062,11 @@ function switchTab(t) {
     b.classList.toggle('active', on);
     b.setAttribute('aria-selected', on ? 'true' : 'false');
   });
-  ['measure', 'concern', 'report'].forEach(k => {
+  ['measure', 'concern', 'report', 'compare'].forEach(k => {
     document.getElementById('panel-' + k).style.display = (k === t) ? 'flex' : 'none';
   });
   if (t === 'report') renderReport();
+  if (t === 'compare') openCompareTab();
 }
 
 function refreshSlotUI() {
@@ -1520,6 +1690,7 @@ function renderMetrics() {
         '<div class="d">' + m.note + '</div>' +
       '</div>'
     ).join('');
+    if (typeof refreshTlCurrentAll === 'function') refreshTlCurrentAll();
     return;
   }
   grid.classList.remove('cols5');
@@ -1542,6 +1713,7 @@ function renderMetrics() {
         '<div class="d">' + c.note + '</div>' +
       '</div>';
   }).join('');
+  if (typeof refreshTlCurrentAll === 'function') refreshTlCurrentAll();
 }
 
 function renderConcernGroup(list) {
@@ -1671,9 +1843,13 @@ function buildReportText() {
 }
 
 function renderReport() {
+  const mn = (document.getElementById('memberName').value || '').trim();
+  if (!tlDraft.name && mn) tlDraft.name = mn;
   document.getElementById('reportText').textContent = buildReportText();
   renderVisualReport();
   renderHistory();
+  refreshTlCurrentAll();
+  applyDraftToForm();
 }
 
 // ---------------------------------------------------------------------------
@@ -2062,13 +2238,571 @@ function esc(s) {
   return String(s || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 }
 
+// ---------------------------------------------------------------------------
+// 4. 전후 비교 · 장기 변화 타임라인 (IndexedDB · 이 기기 브라우저에만 저장, 서버 전송 0건)
+// ---------------------------------------------------------------------------
+const TL_DB_NAME = 'baliness_check_timeline';
+const TL_DB_VER = 1;
+const TL_LABELS = ['관리 전', '1회 후', '1주 후', '1개월 후', '2개월 후', '3개월 후'];
+const TL_PREFIXES = ['report', 'compare'];
+const TL_COMPARE_ROWS = [
+  { id: 'eye', label: '눈꼬리 기울기', color: '#2E6F9E', get: m => m.eye },
+  { id: 'brow', label: '눈썹 높이', color: '#7D5BA6', get: m => m.brow },
+  { id: 'cheekWidthDiff', label: '광대·볼 너비 차이', color: '#A98249', get: m => m.cheekWidthDiff },
+  { id: 'lip', label: '입꼬리 기울기', color: '#B05A5A', get: m => m.lip },
+  { id: 'jawPct', label: '턱 끝 편차', color: '#5A6B4D', get: m => m.jawPct }
+];
+const tlState = { loaded: false, error: false, customers: [], sessions: [], currentCustomerId: null, aId: null, bId: null };
+let tlSaving = false;
+
+function tlToday() {
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+const tlDraft = { name: '', label: '', date: tlToday(), memo: '', withPhoto: true };
+
+let tlDbPromise = null;
+function openTimelineDb() {
+  if (!('indexedDB' in window)) return Promise.reject(new Error('indexeddb-unavailable'));
+  if (tlDbPromise) return tlDbPromise;
+  tlDbPromise = new Promise((resolve, reject) => {
+    let req;
+    try { req = indexedDB.open(TL_DB_NAME, TL_DB_VER); } catch (e) { reject(e); return; }
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains('customers')) {
+        const cs = db.createObjectStore('customers', { keyPath: 'id' });
+        cs.createIndex('name', 'name', { unique: false });
+      }
+      if (!db.objectStoreNames.contains('sessions')) {
+        const ss = db.createObjectStore('sessions', { keyPath: 'id' });
+        ss.createIndex('customerId', 'customerId', { unique: false });
+        ss.createIndex('date', 'date', { unique: false });
+      }
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error || new Error('idb-open-failed'));
+    req.onblocked = () => reject(new Error('idb-blocked'));
+  }).catch(e => { tlDbPromise = null; throw e; });
+  return tlDbPromise;
+}
+function tlIdbAll(store) {
+  return openTimelineDb().then(db => new Promise((resolve, reject) => {
+    const tx = db.transaction(store, 'readonly');
+    const req = tx.objectStore(store).getAll();
+    req.onsuccess = () => resolve(req.result || []);
+    req.onerror = () => reject(req.error);
+  }));
+}
+function tlIdbPut(store, value) {
+  return openTimelineDb().then(db => new Promise((resolve, reject) => {
+    const tx = db.transaction(store, 'readwrite');
+    tx.objectStore(store).put(value);
+    tx.oncomplete = () => resolve(value);
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error);
+  }));
+}
+function tlIdbDelete(store, key) {
+  return openTimelineDb().then(db => new Promise((resolve, reject) => {
+    const tx = db.transaction(store, 'readwrite');
+    tx.objectStore(store).delete(key);
+    tx.oncomplete = () => resolve(true);
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error);
+  }));
+}
+function tlIdbDeleteKeys(store, keys) {
+  if (!keys.length) return Promise.resolve(true);
+  return openTimelineDb().then(db => new Promise((resolve, reject) => {
+    const tx = db.transaction(store, 'readwrite');
+    const os = tx.objectStore(store);
+    keys.forEach(k => os.delete(k));
+    tx.oncomplete = () => resolve(true);
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error);
+  }));
+}
+
+function tlEl(prefix, name) { return document.getElementById('tl-' + name + '-' + prefix); }
+
+async function ensureTimelineLoaded(force) {
+  if (tlState.loaded && !force) return;
+  try {
+    const res = await Promise.all([tlIdbAll('customers'), tlIdbAll('sessions')]);
+    tlState.customers = (res[0] || []).filter(c => c && c.id && c.name).sort((a, b) => String(a.createdAt || '').localeCompare(String(b.createdAt || '')) || String(a.name).localeCompare(String(b.name)));
+    tlState.sessions = (res[1] || []).filter(s => s && s.id && s.customerId);
+    tlState.error = false;
+  } catch (e) {
+    tlState.error = true;
+    tlState.customers = [];
+    tlState.sessions = [];
+  }
+  tlState.loaded = true;
+}
+async function reloadTimeline() {
+  tlState.loaded = false;
+  await ensureTimelineLoaded(true);
+}
+
+function mountTimelineForm(prefix) {
+  const el = document.getElementById('tlForm-' + prefix);
+  if (!el) return;
+  el.innerHTML =
+    '<div class="tl-form" data-prefix="' + prefix + '">' +
+      '<div class="tl-field">' +
+        '<label class="tl-label" for="tl-name-' + prefix + '">고객명(별칭) <span class="tl-optional">저장된 고객을 고르거나 새로 입력</span></label>' +
+        '<select id="tl-sel-' + prefix + '" onchange="tlOnPickCustomer(\'' + prefix + '\', this.value)" aria-label="저장된 고객 선택"><option value="">＋ 새 고객명 입력</option></select>' +
+        '<input type="text" id="tl-name-' + prefix + '" placeholder="예: 김○○ 님 (고객명 또는 별칭)" autocomplete="off" oninput="tlOnNameInput(\'' + prefix + '\')">' +
+      '</div>' +
+      '<div class="tl-field">' +
+        '<div class="tl-label">회차 라벨 <span class="tl-optional">빠른 선택 또는 직접 입력</span></div>' +
+        '<div class="tl-chips" id="tl-chips-' + prefix + '">' +
+          TL_LABELS.map(l => '<button type="button" class="tl-chip" data-label="' + l + '" aria-pressed="false" onclick="tlOnPickLabel(\'' + prefix + '\', \'' + l + '\')">' + l + '</button>').join('') +
+        '</div>' +
+        '<input type="text" id="tl-label-' + prefix + '" placeholder="직접 입력 (예: 3개월 후)" autocomplete="off" oninput="tlOnLabelInput(\'' + prefix + '\')">' +
+      '</div>' +
+      '<div class="tl-two">' +
+        '<div class="tl-field"><label class="tl-label" for="tl-date-' + prefix + '">날짜</label><input type="date" id="tl-date-' + prefix + '" onchange="tlOnFieldChange(\'' + prefix + '\')"></div>' +
+        '<div class="tl-field"><label class="tl-label" for="tl-memo-' + prefix + '">메모 (선택)</label><input type="text" id="tl-memo-' + prefix + '" placeholder="예: 3주 만에 재측정" autocomplete="off" oninput="tlOnFieldChange(\'' + prefix + '\')"></div>' +
+      '</div>' +
+      '<label class="tl-check"><input type="checkbox" id="tl-photo-' + prefix + '" checked onchange="tlOnFieldChange(\'' + prefix + '\')"> 이 기기 브라우저에만 사진 함께 저장(서버 전송 없음)</label>' +
+      '<div class="tl-current" id="tl-current-' + prefix + '"></div>' +
+      '<button type="button" class="btn-key tl-save-btn" id="tl-save-' + prefix + '" onclick="saveTimelineEntry(\'' + prefix + '\')">지금 측정 결과를 타임라인에 저장</button>' +
+    '</div>';
+  applyDraftToForm();
+}
+
+function buildCustomerOptions(prefix) {
+  const sel = tlEl(prefix, 'sel');
+  if (!sel) return;
+  const key = tlState.customers.map(c => c.id + ':' + c.name + ':' + tlState.sessions.filter(s => s.customerId === c.id).length).join('|');
+  if (sel.dataset.key !== key) {
+    let html = '<option value="">＋ 새 고객명 입력</option>';
+    tlState.customers.forEach(c => {
+      const n = tlState.sessions.filter(s => s.customerId === c.id).length;
+      html += '<option value="' + esc(c.id) + '">' + esc(c.name) + ' (' + n + '건)</option>';
+    });
+    sel.innerHTML = html;
+    sel.dataset.key = key;
+  }
+  const match = tlState.customers.find(c => c.name === (tlDraft.name || '').trim());
+  sel.value = match ? match.id : '';
+}
+
+function applyDraftToForm() {
+  TL_PREFIXES.forEach(p => {
+    const nameEl = tlEl(p, 'name');
+    if (!nameEl) return;
+    if (document.activeElement !== nameEl && nameEl.value !== (tlDraft.name || '')) nameEl.value = tlDraft.name || '';
+    const labelEl = tlEl(p, 'label');
+    if (labelEl && document.activeElement !== labelEl && labelEl.value !== (tlDraft.label || '')) labelEl.value = tlDraft.label || '';
+    const dateEl = tlEl(p, 'date');
+    if (dateEl && dateEl.value !== (tlDraft.date || '')) dateEl.value = tlDraft.date || '';
+    const memoEl = tlEl(p, 'memo');
+    if (memoEl && document.activeElement !== memoEl && memoEl.value !== (tlDraft.memo || '')) memoEl.value = tlDraft.memo || '';
+    const phEl = tlEl(p, 'photo');
+    if (phEl) phEl.checked = !!tlDraft.withPhoto;
+    buildCustomerOptions(p);
+    document.querySelectorAll('#tl-chips-' + p + ' .tl-chip').forEach(b => {
+      const on = b.getAttribute('data-label') === tlDraft.label;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+  refreshTlCurrentAll();
+}
+
+function tlOnPickCustomer(prefix, id) {
+  const cust = tlState.customers.find(c => c.id === id);
+  tlDraft.name = cust ? cust.name : '';
+  applyDraftToForm();
+}
+function tlOnNameInput(prefix) {
+  const el = tlEl(prefix, 'name');
+  tlDraft.name = el ? el.value : '';
+  applyDraftToForm();
+}
+function tlOnPickLabel(prefix, label) {
+  tlDraft.label = label;
+  applyDraftToForm();
+}
+function tlOnLabelInput(prefix) {
+  const el = tlEl(prefix, 'label');
+  tlDraft.label = el ? el.value : '';
+  applyDraftToForm();
+}
+function tlOnFieldChange(prefix) {
+  const d = tlEl(prefix, 'date'); if (d) tlDraft.date = d.value || '';
+  const m = tlEl(prefix, 'memo'); if (m) tlDraft.memo = m.value || '';
+  const ph = tlEl(prefix, 'photo'); if (ph) tlDraft.withPhoto = !!ph.checked;
+  applyDraftToForm();
+}
+
+function refreshTlCurrentAll() {
+  TL_PREFIXES.forEach(p => renderTlCurrent(p));
+}
+function renderTlCurrent(prefix) {
+  const el = tlEl(prefix, 'current');
+  if (!el) return;
+  const fa = pickFaceAuto();
+  if (!fa) {
+    el.innerHTML = '<span class="tl-warn">아직 얼굴 AI 측정 결과가 없어요.</span> <b>1. 사진 · 측정</b>에서 얼굴 정면 사진을 올려 AI 측정을 마치면 바로 저장할 수 있어요.';
+    return;
+  }
+  const m = {};
+  fa.a.metrics.forEach(x => { m[x.key] = x; });
+  const ex = fa.a.extra || {};
+  el.innerHTML = '<b>지금 저장할 측정값</b> (' + SLOTS[fa.slot].label + ' 사진 기준)<br>' +
+    '눈꼬리 ' + m.eye.value + ' · 눈썹 ' + m.brow.value + ' · 광대·볼 너비 차이 ' + (ex.cheekDiffPct || 0).toFixed(1) + '% · 입꼬리 ' + m.lip.value + ' · 턱 끝 편차 ' + m.chin.value +
+    (tlDraft.withPhoto ? ' · 사진 썸네일 함께 저장' : ' · 사진 없이 수치만 저장');
+}
+
+function parseMetricNum(v) {
+  const n = parseFloat(String(v == null ? '' : v).replace(/[^0-9.\-]/g, ''));
+  return isNaN(n) ? 0 : n;
+}
+function buildTimelineMetrics(a) {
+  const m = {};
+  a.metrics.forEach(x => { m[x.key] = x; });
+  const ex = a.extra || {};
+  const diffPct = Number((ex.cheekDiffPct || 0).toFixed(1));
+  return {
+    eye: { value: parseMetricNum(m.eye && m.eye.value), unit: '°', dir: shortDir(m.eye && m.eye.note) },
+    brow: { value: parseMetricNum(m.brow && m.brow.value), unit: '°', dir: shortDir(m.brow && m.brow.note) },
+    cheek: { value: parseMetricNum(m.cheek && m.cheek.value), unit: '°', dir: shortDir(m.cheek && m.cheek.note) },
+    cheekWidthDiff: { value: diffPct, unit: '%', dir: diffPct < 1.5 ? '좌우 비슷' : memberSide(ex.cheekWider || 'left') + ' 넓음' },
+    lip: { value: parseMetricNum(m.lip && m.lip.value), unit: '°', dir: shortDir(m.lip && m.lip.note) },
+    jawPct: { value: parseMetricNum(m.chin && m.chin.value), unit: '%', dir: shortDir(m.chin && m.chin.note) },
+    jawDeg: { value: Number((ex.chinAngle || 0).toFixed(1)), unit: '°', dir: shortDir(m.chin && m.chin.note) }
+  };
+}
+function makeFaceThumb(slot) {
+  return loadPhotoImage(slot).then(img => {
+    if (!img || !img.naturalWidth) return null;
+    const maxW = 640;
+    const scale = Math.min(1, maxW / img.naturalWidth);
+    const w = Math.max(1, Math.round(img.naturalWidth * scale));
+    const h = Math.max(1, Math.round(img.naturalHeight * scale));
+    const cv = document.createElement('canvas');
+    cv.width = w; cv.height = h;
+    const ctx = cv.getContext('2d');
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(img, 0, 0, w, h);
+    return cv.toDataURL('image/jpeg', 0.72);
+  }).catch(() => null);
+}
+
+async function saveTimelineEntry(prefix) {
+  if (tlSaving) return;
+  const btn = tlEl(prefix, 'save');
+  const name = (tlDraft.name || '').trim();
+  const label = (tlDraft.label || '').trim();
+  const date = (tlDraft.date || tlToday()).trim();
+  const memo = (tlDraft.memo || '').trim();
+  const fa = pickFaceAuto();
+  if (!fa) { showToast('먼저 1. 사진 · 측정에서 얼굴 정면 사진을 올려 AI 측정을 마쳐 주세요.'); return; }
+  if (!name) { showToast('고객명(별칭)을 고르거나 입력해 주세요.'); return; }
+  if (!label) { showToast('회차 라벨을 고르거나 입력해 주세요. (예: 관리 전, 1주 후)'); return; }
+  tlSaving = true;
+  if (btn) btn.disabled = true;
+  try {
+    await ensureTimelineLoaded();
+    if (tlState.error) throw new Error('idb-unavailable');
+    const nowIso = new Date().toISOString();
+    let cust = tlState.customers.find(c => c.name === name);
+    if (!cust) {
+      cust = { id: 'c_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7), name: name, createdAt: nowIso, updatedAt: nowIso };
+      await tlIdbPut('customers', cust);
+    }
+    let thumb = null;
+    if (tlDraft.withPhoto) {
+      try { thumb = await makeFaceThumb(fa.slot); } catch (e) { thumb = null; }
+    }
+    const session = {
+      id: 's_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+      customerId: cust.id,
+      customerName: cust.name,
+      label: label,
+      date: date,
+      memo: memo,
+      thumbDataUrl: thumb,
+      metrics: buildTimelineMetrics(fa.a),
+      concernLabels: ALL_CONCERNS.filter(c => selectedConcerns.includes(c.id)).map(c => c.label),
+      createdAt: nowIso
+    };
+    await tlIdbPut('sessions', session);
+    await reloadTimeline();
+    tlState.currentCustomerId = cust.id;
+    tlState.aId = null;
+    tlState.bId = null;
+    tlDraft.label = '';
+    tlDraft.memo = '';
+    applyDraftToForm();
+    ensureCompareSelection();
+    renderCustomerPicker();
+    renderCompareStage();
+    renderTimelineList();
+    showToast('타임라인에 저장했어요: ' + cust.name + ' · ' + label + (thumb ? ' (사진 포함)' : ' (수치만)'));
+  } catch (e) {
+    showToast('저장하지 못했어요. 브라우저 저장 공간이 부족하거나 저장이 막혀 있을 수 있어요.');
+  } finally {
+    tlSaving = false;
+    if (btn) btn.disabled = false;
+  }
+}
+
+function tlSessionsOf(custId) {
+  return tlState.sessions.filter(s => s.customerId === custId).sort((a, b) => {
+    const ka = String(a.date || '') + ' ' + String(a.createdAt || '');
+    const kb = String(b.date || '') + ' ' + String(b.createdAt || '');
+    return ka < kb ? -1 : ka > kb ? 1 : 0;
+  });
+}
+function ensureCompareSelection() {
+  const cust = tlState.customers.find(c => c.id === tlState.currentCustomerId) || tlState.customers[0] || null;
+  tlState.currentCustomerId = cust ? cust.id : null;
+  if (!cust) { tlState.aId = null; tlState.bId = null; return; }
+  const list = tlSessionsOf(cust.id);
+  if (!list.length) { tlState.aId = null; tlState.bId = null; return; }
+  const ids = list.map(s => s.id);
+  if (!ids.includes(tlState.aId)) tlState.aId = ids[0];
+  if (!ids.includes(tlState.bId)) tlState.bId = ids[ids.length - 1];
+}
+function tlCurrentCustomer() {
+  return tlState.customers.find(c => c.id === tlState.currentCustomerId) || null;
+}
+
+async function openCompareTab() {
+  applyDraftToForm();
+  if (!tlState.loaded) {
+    const picker = document.getElementById('customerPicker');
+    if (picker) picker.innerHTML = '<p class="sub">저장된 타임라인을 불러오는 중...</p>';
+    await ensureTimelineLoaded();
+  }
+  renderCompareAll();
+}
+
+function renderCompareAll() {
+  ensureCompareSelection();
+  renderCustomerPicker();
+  renderCompareStage();
+  renderTimelineList();
+}
+
+function renderCustomerPicker() {
+  const el = document.getElementById('customerPicker');
+  const sumEl = document.getElementById('tlSummary');
+  if (!el) return;
+  if (tlState.error) {
+    el.innerHTML = '<p class="sub">이 브라우저에서 저장 공간(IndexedDB)을 열 수 없어요. 시크릿 모드이거나 브라우저 저장이 막혀 있지 않은지 확인해 주세요.</p>';
+    if (sumEl) sumEl.textContent = '';
+    return;
+  }
+  if (!tlState.customers.length) {
+    el.innerHTML = '<p class="sub">아직 저장된 고객이 없어요. 위 저장 폼에서 고객명과 회차 라벨을 적고 <b>지금 측정 결과를 타임라인에 저장</b>을 누르면 첫 기록이 만들어져요.</p>';
+    if (sumEl) sumEl.textContent = '';
+    return;
+  }
+  const cust = tlCurrentCustomer();
+  if (sumEl) sumEl.textContent = cust ? cust.name : '';
+  el.innerHTML =
+    '<div class="cust-chips" role="group" aria-label="저장된 고객 선택">' +
+      tlState.customers.map(c => {
+        const n = tlState.sessions.filter(s => s.customerId === c.id).length;
+        const on = c.id === tlState.currentCustomerId;
+        return '<button type="button" class="cust-chip' + (on ? ' active' : '') + '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="tlSelectCustomer(\'' + c.id + '\')">' + esc(c.name) + ' <span class="cust-badge">' + n + '건</span></button>';
+      }).join('') +
+    '</div>' +
+    '<div class="cust-actions">' +
+      '<span class="sub" style="margin:0">고객을 누르면 그 고객의 전후 기록을 보여 드려요.</span>' +
+      '<button type="button" class="cust-del" onclick="tlDeleteCustomer()">이 고객 삭제</button>' +
+    '</div>';
+}
+
+function tlOptionsHtml(list, selectedId) {
+  return list.map(s => {
+    const on = s.id === selectedId;
+    return '<option value="' + s.id + '"' + (on ? ' selected' : '') + '>' + esc(s.label) + ' · ' + esc(s.date) + (s.memo ? ' · ' + esc(s.memo.slice(0, 14)) : '') + '</option>';
+  }).join('');
+}
+function tlBaSideHtml(tag, word, s) {
+  const photo = s.thumbDataUrl
+    ? '<img src="' + s.thumbDataUrl + '" alt="' + tag + ' ' + esc(s.label) + ' 측정 사진 썸네일">'
+    : '<div class="ba-noimg"><span>사진 없음</span><small>‘사진 함께 저장’을 끄고 저장했거나 사진이 없었어요.</small></div>';
+  return '<article class="ba-side" data-side="' + tag + '">' +
+    '<div class="ba-photo">' + photo +
+      '<span class="ba-ov-tag' + (tag === 'B' ? ' b' : '') + '">' + tag + ' · ' + esc(s.label) + '</span>' +
+      '<span class="ba-ov-date">' + esc(s.date) + '</span>' +
+    '</div>' +
+    '<div class="ba-cap"><b>' + tag + ' (' + word + ')</b><span>' + esc(s.label) + ' · ' + esc(s.date) + '</span></div>' +
+  '</article>';
+}
+function renderCompareStage() {
+  const stage = document.getElementById('compareStage');
+  const table = document.getElementById('compareTable');
+  if (!stage || !table) return;
+  const cust = tlCurrentCustomer();
+  const list = cust ? tlSessionsOf(cust.id) : [];
+  if (!cust || !list.length) {
+    stage.innerHTML = '<p class="tl-empty">' + (tlState.error ? '저장 공간을 열 수 없어 기록을 표시할 수 없어요.' : '저장된 기록이 아직 없어요. 위 저장 폼에서 현재 측정 결과를 저장하면 A(이전) ↔ B(비교) 사진과 수치 변화가 여기에 나타나요.') + '</p>';
+    table.innerHTML = '';
+    return;
+  }
+  const A = list.find(s => s.id === tlState.aId) || list[0];
+  const B = list.find(s => s.id === tlState.bId) || list[list.length - 1];
+  stage.innerHTML =
+    '<div class="ba-selectors">' +
+      '<label class="ba-sel"><span class="ba-sel-tag a">A · 이전 (관리 전 등)</span><select id="baSelA" aria-label="A 이전 회차 선택" onchange="tlSetCompare(\'a\', this.value)">' + tlOptionsHtml(list, A.id) + '</select></label>' +
+      '<label class="ba-sel"><span class="ba-sel-tag b">B · 비교 (관리 후 등)</span><select id="baSelB" aria-label="B 비교 회차 선택" onchange="tlSetCompare(\'b\', this.value)">' + tlOptionsHtml(list, B.id) + '</select></label>' +
+    '</div>' +
+    '<div class="ba-grid">' + tlBaSideHtml('A', '이전', A) + tlBaSideHtml('B', '비교', B) + '</div>' +
+    (list.length < 2 ? '<p class="sub ba-hint">아직 기록이 1건이에요. 다음 회차를 저장하면 A(이전) ↔ B(비교)로 자동 비교돼요.</p>' : '');
+  table.innerHTML = buildCompareTableHtml(A, B);
+}
+
+function buildCompareTableHtml(A, B) {
+  const rows = TL_COMPARE_ROWS.map(r => {
+    const a = A.metrics ? r.get(A.metrics) : null;
+    const b = B.metrics ? r.get(B.metrics) : null;
+    if (!a || !b) {
+      return '<div class="cmp-item" data-metric="' + r.id + '"><div class="cmp-top"><span class="cmp-name"><i class="dot" style="background:' + r.color + '"></i>' + r.label + '</span><span class="cmp-diff same">비교 불가</span></div></div>';
+    }
+    const av = Number(a.value) || 0;
+    const bv = Number(b.value) || 0;
+    const unit = a.unit || '';
+    const d = Math.round((bv - av) * 10) / 10;
+    let cls = 'same', badge = '변화 없음', word = '변화 없음';
+    if (d < 0) { cls = 'down'; badge = '▼ ' + Math.abs(d).toFixed(1) + unit; word = '완만해짐'; }
+    else if (d > 0) { cls = 'up'; badge = '▲ +' + d.toFixed(1) + unit; word = '커짐'; }
+    return '<div class="cmp-item ' + cls + '" data-metric="' + r.id + '">' +
+      '<div class="cmp-top">' +
+        '<span class="cmp-name"><i class="dot" style="background:' + r.color + '"></i>' + r.label + '</span>' +
+        '<span class="cmp-diff ' + cls + '">' + badge + '</span>' +
+      '</div>' +
+      '<div class="cmp-vals">' +
+        '<span>A <b>' + av.toFixed(1) + unit + '</b></span>' +
+        '<span class="cmp-arrow">→</span>' +
+        '<span>B <b>' + bv.toFixed(1) + unit + '</b></span>' +
+        '<span class="cmp-word ' + cls + '">' + word + '</span>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+  return '<h3 class="cmp-title">AI 478점 수치 변화 비교 <span>변화 추이 참고</span></h3>' +
+    '<div class="cmp-list">' + rows + '</div>' +
+    '<p class="cmp-note">수치가 작을수록 좌우 차이가 줄어든 상태예요. 촬영 각도·표정·조명에 따라 달라질 수 있어요.</p>';
+}
+
+function renderTimelineList() {
+  const el = document.getElementById('timelineList');
+  const forEl = document.getElementById('tlListFor');
+  if (!el) return;
+  const cust = tlCurrentCustomer();
+  const list = cust ? tlSessionsOf(cust.id).slice().reverse() : [];
+  if (forEl) forEl.textContent = cust ? cust.name + ' · ' + list.length + '건 (최신순)' : '';
+  if (!cust || !list.length) {
+    el.innerHTML = '<p class="tl-empty">' + (tlState.error ? '저장 공간을 열 수 없어 타임라인을 표시할 수 없어요.' : '이 고객의 저장된 기록이 아직 없어요.') + '</p>';
+    return;
+  }
+  el.innerHTML = list.map(s => {
+    const m = s.metrics || {};
+    const items = [['눈꼬리', m.eye], ['눈썹', m.brow], ['광대 너비', m.cheekWidthDiff], ['입꼬리', m.lip], ['턱 끝', m.jawPct]];
+    const sum = items.filter(x => x[1] && typeof x[1].value === 'number').map(x => x[0] + ' ' + x[1].value.toFixed(1) + (x[1].unit || '')).join(' · ');
+    const thumb = s.thumbDataUrl
+      ? '<img src="' + s.thumbDataUrl + '" alt="' + esc(s.label) + ' 썸네일">'
+      : '<span class="tl-thumb-empty">사진<br>없음</span>';
+    return '<div class="tl-card" data-id="' + s.id + '" data-label="' + esc(s.label) + '">' +
+      '<div class="tl-thumb">' + thumb + '</div>' +
+      '<div class="tl-body">' +
+        '<div class="tl-top">' +
+          '<span class="tl-round">' + esc(s.label) + '</span>' +
+          '<span class="tl-date">' + esc(s.date) + '</span>' +
+          (s.thumbDataUrl ? '' : '<span class="tl-nophoto">사진 없음</span>') +
+        '</div>' +
+        '<div class="tl-metrics">' + sum + '</div>' +
+        (s.memo ? '<div class="tl-memo">' + esc(s.memo) + '</div>' : '') +
+        '<div class="tl-actions">' +
+          '<button type="button" class="tl-view-btn" onclick="tlCompareWith(\'' + s.id + '\')">이 회차 비교 A/B로 보기</button>' +
+          '<button type="button" class="tl-del-btn" onclick="tlDeleteSession(\'' + s.id + '\')">삭제</button>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+}
+
+function tlSelectCustomer(id) {
+  if (!tlState.customers.some(c => c.id === id)) return;
+  tlState.currentCustomerId = id;
+  tlState.aId = null;
+  tlState.bId = null;
+  ensureCompareSelection();
+  renderCompareAll();
+}
+function tlSetCompare(which, id) {
+  if (which === 'a') tlState.aId = id; else tlState.bId = id;
+  renderCompareStage();
+}
+function tlCompareWith(id) {
+  const list = tlSessionsOf(tlState.currentCustomerId);
+  if (!list.length) return;
+  if (list.length === 1 || list[0].id === id) {
+    tlState.aId = id;
+    tlState.bId = list[list.length - 1].id;
+  } else {
+    tlState.aId = list[0].id;
+    tlState.bId = id;
+  }
+  renderCompareStage();
+  const stage = document.getElementById('compareStage');
+  if (stage && stage.scrollIntoView) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  showToast('이 회차를 비교 화면에 불러왔어요.');
+}
+async function tlDeleteSession(id) {
+  const s = tlState.sessions.find(x => x.id === id);
+  if (!s) return;
+  if (!confirm('이 회차 기록을 삭제할까요? 사진과 수치가 함께 삭제되며 되돌릴 수 없어요.')) return;
+  try {
+    await tlIdbDelete('sessions', id);
+    if (tlState.aId === id) tlState.aId = null;
+    if (tlState.bId === id) tlState.bId = null;
+    await reloadTimeline();
+    ensureCompareSelection();
+    renderCompareAll();
+    showToast('이 회차 기록을 삭제했어요.');
+  } catch (e) { showToast('삭제하지 못했어요.'); }
+}
+async function tlDeleteCustomer() {
+  const cust = tlCurrentCustomer();
+  if (!cust) return;
+  const keys = tlState.sessions.filter(s => s.customerId === cust.id).map(s => s.id);
+  if (!confirm(cust.name + ' 고객과 저장된 기록 ' + keys.length + '건을 모두 삭제할까요? 되돌릴 수 없어요.')) return;
+  try {
+    await tlIdbDeleteKeys('sessions', keys);
+    await tlIdbDelete('customers', cust.id);
+    tlState.currentCustomerId = null;
+    tlState.aId = null;
+    tlState.bId = null;
+    await reloadTimeline();
+    ensureCompareSelection();
+    renderCompareAll();
+    showToast(cust.name + ' 고객을 삭제했어요.');
+  } catch (e) { showToast('삭제하지 못했어요.'); }
+}
+
 // init
 document.getElementById('memberName').value = localStorage.getItem('fb_draft_name') || '';
 document.getElementById('counselMemo').value = localStorage.getItem('fb_draft_memo') || '';
+if (!tlDraft.name) { const initName = (document.getElementById('memberName').value || '').trim(); if (initName) tlDraft.name = initName; }
+if (!tlDraft.date) tlDraft.date = tlToday();
+mountTimelineForm('report');
+mountTimelineForm('compare');
 refreshSlotUI();
 renderMetrics();
 renderConcerns();
 renderHistory();
+applyDraftToForm();
+ensureTimelineLoaded().then(() => { applyDraftToForm(); });
 </script>
 </body>
 </html>
