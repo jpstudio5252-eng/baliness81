@@ -1,0 +1,1521 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나의 균형 상태 체크하기 — 얼굴·전신 좌우 균형 무료 셀프 체크 | 발리너스 BALINESS</title>
+<meta name="description" content="발리너스의 무료 웰니스 셀프 체크 도구입니다. 얼굴 정면(무표정·표정) 사진을 올리면 AI가 478개 얼굴 기준점으로 눈꼬리·눈썹·광대·입꼬리·턱 끝의 좌우 기울기를 자동 측정하고, 전신 정면 사진으로 귀·어깨·골반·무릎 균형을 확인합니다. 사진은 기기 브라우저에서만 열리고 서버로 전송·저장되지 않습니다.">
+<link rel="canonical" href="https://baliness81.com/check/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1A1410">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="발리너스 BALINESS">
+<meta property="og:title" content="나의 균형 상태 체크하기 — 얼굴·전신 좌우 균형 셀프 체크 | 발리너스">
+<meta property="og:description" content="얼굴 사진을 올리면 AI가 좌우 기울기와 높은 쪽을 자동 측정하는 무료 비의료 웰니스 셀프 체크 도구. 사진은 서버로 전송되지 않습니다.">
+<meta property="og:url" content="https://baliness81.com/check/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://baliness81.com/assets/og-baliness81.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="발리너스 BALINESS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="나의 균형 상태 체크하기 | 발리너스 BALINESS">
+<meta name="twitter:description" content="얼굴 사진 한 장으로 좌우 균형을 자동 측정하는 무료 비의료 웰니스 셀프 체크 도구">
+<meta name="twitter:image" content="https://baliness81.com/assets/og-baliness81.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","@id":"https://baliness81.com/check/#app","name":"나의 균형 상태 체크하기 — 얼굴·전신 좌우 균형 셀프 체크","url":"https://baliness81.com/check/","description":"얼굴 정면(무표정·표정) 사진을 올리면 브라우저 안에서 AI(478개 얼굴 기준점)가 눈꼬리·눈썹·광대·입꼬리·턱 끝의 좌우 기울기와 볼 너비 차이를 자동 측정하고, 전신 정면 사진으로 귀·어깨·골반·무릎 균형을 확인해 연관 근육 그룹·흔한 생활 습관·부드러운 팁을 요약 리포트로 정리하는 무료 비의료 웰니스 셀프 체크 도구입니다. 사진은 기기 브라우저 화면에서만 열리며 서버로 전송·저장되지 않습니다.","applicationCategory":"LifestyleApplication","applicationSubCategory":"비의료 웰니스 셀프 체크","operatingSystem":"웹 브라우저 (PC · 태블릿 · 모바일)","browserRequirements":"JavaScript(모듈·WebAssembly)를 지원하는 최신 웹 브라우저. 별도 설치 불필요","isAccessibleForFree":true,"inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW","availability":"https://schema.org/InStock"},"publisher":{"@id":"https://baliness81.com/#org"},"featureList":["얼굴 사진 업로드 즉시 478개 얼굴 기준점 자동 검출(브라우저 내 로컬 추론, MediaPipe Face Landmarker)","눈꼬리·눈썹·광대/볼·입꼬리 기울기(°)와 턱 끝 중심 편차(%·°), 좌우 볼 너비 차이(%) 자동 측정","고개 기울어짐(눈 수평 4° 이상) 자동 안내","자동 측정 결과에 따른 고민·연관 근육·생활 습관 카드 자동 추천(해제·추가 가능)","전신 정면 기준점 4쌍(귀·어깨·골반·무릎) 좌우 기울기 측정","상담 메모와 요약 리포트 복사, 기기 내 기록 보관(사진 제외)","사진은 브라우저 화면에서만 처리되고 서버로 전송·저장되지 않음"],"disclaimer":"이 도구의 선·수치·근육 매칭은 질환의 진단이나 의료적 판단이 아닌 일상 습관과 좌우 균형을 살펴보는 참고 자료입니다."},
+{"@type":"WebPage","@id":"https://baliness81.com/check/#webpage","url":"https://baliness81.com/check/","name":"나의 균형 상태 체크하기 — 얼굴·전신 좌우 균형 셀프 체크 | 발리너스 BALINESS","isPartOf":{"@id":"https://baliness81.com/#website"},"about":{"@id":"https://baliness81.com/check/#app"},"publisher":{"@id":"https://baliness81.com/#org"},"inLanguage":"ko","datePublished":"2026-12-29","dateModified":"2026-12-29"}
+]}
+</script>
+<style>
+  :root {
+    --ground: #F5EFE6;
+    --card: #FFFDF9;
+    --fill: #EDE4D5;
+    --line: #DCCFB8;
+    --text: #241C17;
+    --quiet: #6E6055;
+    --key: #241C17;
+    --on-key: #F7F1E6;
+    --gold: #8F6A33;
+    --gold-bright: #E5C888;
+    --gold-bg: #F4E8D1;
+    --ok: #2B6B4F;
+    --ok-bg: #E3F0E9;
+    --warn: #8A4F1B;
+    --warn-bg: #F8EBDD;
+    --c-eye: #2E6F9E;
+    --c-brow: #7D5BA6;
+    --c-cheek: #A98249;
+    --c-lip: #B05A5A;
+    --c-jaw: #5A6B4D;
+    --serif: 'Baliness Serif', 'Noto Serif KR', 'Noto Serif CJK KR', Georgia, serif;
+    --sans: 'Pretendard', 'Baliness Sans', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #15100C;
+      --card: #201913;
+      --fill: #2B221A;
+      --line: #3E3227;
+      --text: #F5EFE6;
+      --quiet: #BAAC9C;
+      --key: #E5C888;
+      --on-key: #1A1410;
+      --gold: #E5C888;
+      --gold-bright: #F0D494;
+      --gold-bg: rgba(229,200,136,.15);
+      --ok: #6FCF97;
+      --ok-bg: rgba(111,207,151,.15);
+      --warn: #F2B56B;
+      --warn-bg: rgba(242,181,107,.14);
+      --c-eye: #6FA8CF;
+      --c-brow: #B79BDB;
+      --c-cheek: #D4B07A;
+      --c-lip: #D98B8B;
+      --c-jaw: #93A886;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--ground); color: var(--text);
+    font-family: var(--sans);
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all; overflow-wrap: break-word;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body { padding: 0 14px calc(40px + env(safe-area-inset-bottom)); }
+  a { color: inherit; }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--key); color: var(--on-key); padding: 10px 16px; border-radius: 6px; z-index: 99; }
+  .skip:focus { left: 14px; top: 10px; }
+  .wrap { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+
+  .topbar {
+    max-width: 860px; margin: 0 auto; padding: 14px 2px 12px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .home-back {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; font-weight: 600; color: var(--gold); text-decoration: none;
+    padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--card); min-height: 36px;
+  }
+  .home-back:hover, .home-back:focus-visible { border-color: var(--gold); }
+  .top-brand { font-family: var(--serif); font-size: 13px; letter-spacing: .34em; color: var(--quiet); white-space: nowrap; }
+
+  button, input, textarea {
+    font-family: inherit; font-size: 14px; color: var(--text);
+    appearance: none; -webkit-appearance: none; border: none; outline: none;
+  }
+  button {
+    cursor: pointer; min-height: 44px; border-radius: 12px; padding: 0 14px;
+    font-weight: 600; transition: transform 110ms ease, opacity 110ms ease;
+  }
+  button:active { transform: scale(.97); }
+  button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input[type="text"], textarea {
+    background: var(--fill); border-radius: 12px; padding: 12px 14px; width: 100%; min-height: 44px;
+  }
+  textarea { min-height: 82px; resize: vertical; line-height: 1.5; }
+  input[type="text"]:focus, textarea:focus { box-shadow: 0 0 0 2px var(--gold); }
+
+  .hero {
+    background: linear-gradient(155deg, #241C17 0%, #1A1410 55%, #2E231A 100%);
+    color: #F5EFE6; border-radius: 20px; padding: 20px 18px 18px;
+    display: flex; flex-direction: column; gap: 10px;
+    border: 1px solid rgba(229,200,136,.32);
+  }
+  .hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .eyebrow { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .26em; color: var(--gold-bright); font-weight: 600; }
+  .hero h1 {
+    margin: 0; font-family: var(--serif);
+    font-size: clamp(21px, 3.4vw, 28px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.28;
+  }
+  .hero-sub { margin: 6px 0 0; font-size: 13px; color: rgba(245,239,230,.78); line-height: 1.55; max-width: 560px; }
+  .priv-pill {
+    background: rgba(229,200,136,.2); color: #F0D494; border: 1px solid rgba(229,200,136,.45); border-radius: 999px;
+    padding: 5px 10px; font-size: 11px; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+  }
+  .privacy-line {
+    margin: 0; padding: 9px 12px; border-radius: 12px;
+    background: rgba(229,200,136,.1); color: rgba(245,239,230,.86);
+    font-size: 12px; line-height: 1.5;
+  }
+
+  .tabs {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+    background: var(--card); border-radius: 16px; padding: 5px;
+    border: 1px solid var(--line);
+  }
+  .tab {
+    background: transparent; color: var(--quiet); border-radius: 11px;
+    min-height: 44px; font-size: 13px; font-weight: 600; padding: 0 6px;
+  }
+  .tab.active { background: var(--key); color: var(--on-key); }
+
+  .card {
+    background: var(--card); border-radius: 18px; padding: 16px;
+    border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; min-width: 0;
+  }
+  .card h2 { margin: 0; font-size: 16px; font-weight: 700; display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+  .sub { font-size: 13px; color: var(--quiet); line-height: 1.55; margin: 0; }
+
+  .slot-switch { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .slot-btn {
+    background: var(--fill); color: var(--quiet); min-height: 48px; font-size: 12.5px; line-height: 1.25;
+    border-radius: 12px; padding: 6px 4px;
+  }
+  .slot-btn.active { background: var(--gold-bg); color: var(--text); box-shadow: inset 0 0 0 1.5px var(--gold); }
+
+  .upload-bar { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 6px; }
+  .btn-key { background: var(--key); color: var(--on-key); display: inline-flex; align-items: center; justify-content: center; gap: 4px; font-size: 13px; padding: 0 8px; }
+  .btn-fill { background: var(--fill); color: var(--text); display: inline-flex; align-items: center; justify-content: center; gap: 4px; font-size: 13px; padding: 0 8px; }
+  .file-label {
+    cursor: pointer; min-height: 44px; border-radius: 12px; padding: 0 8px;
+    background: var(--key); color: var(--on-key); font-size: 13px; font-weight: 600;
+    display: inline-flex; align-items: center; justify-content: center; white-space: nowrap;
+  }
+  .file-label input { display: none; }
+
+  .align-bar {
+    display: none; background: var(--fill); border-radius: 12px; padding: 10px 12px;
+    flex-direction: column; gap: 8px;
+  }
+  .align-row { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--quiet); }
+  .align-row span { width: 42px; flex-shrink: 0; font-weight: 600; }
+  .align-row input[type="range"] { flex: 1; accent-color: var(--gold); min-height: 28px; height: 28px; background: transparent; -webkit-appearance: none; appearance: none; cursor: pointer; }
+  .align-row input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 999px; background: var(--line); }
+  .align-row input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -7px; border-radius: 50%; background: var(--gold); border: 2px solid var(--card); }
+  .align-row input[type="range"]::-moz-range-track { height: 6px; border-radius: 999px; background: var(--line); }
+  .align-row input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--gold); border: 2px solid var(--card); }
+  .auto-status {
+    font-size: 12px; color: var(--ok); background: var(--ok-bg);
+    border-radius: 9px; padding: 7px 10px; font-weight: 600; display: none; line-height: 1.5;
+  }
+  .auto-status.loading { color: var(--gold); background: var(--gold-bg); }
+  .auto-status.warn { color: var(--warn); background: var(--warn-bg); }
+
+  .stage-wrap {
+    position: relative; width: 100%; max-width: 500px; margin: 0 auto;
+    border-radius: 16px; overflow: hidden; background: var(--fill);
+    border: 1px dashed var(--line); touch-action: none; user-select: none;
+  }
+  .stage-wrap.stage-body { max-width: 380px; }
+  .stage-empty {
+    min-height: 300px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center;
+    padding: 24px; gap: 8px; color: var(--quiet); font-size: 13px; line-height: 1.55;
+  }
+  .stage-empty strong { color: var(--text); font-size: 15px; }
+  .stage-canvas-box { position: relative; width: 100%; display: none; overflow: hidden; }
+  #imgLayer { transform-origin: center center; width: 100%; }
+  .stage-canvas-box img { display: block; width: 100%; height: auto; pointer-events: none; }
+  .stage-svg { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+
+  .legend-row { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+  .leg {
+    display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px;
+    border-radius: 999px; background: var(--fill); font-weight: 600;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 99px; flex-shrink: 0; }
+
+  .metric-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  @media (min-width: 600px) { .metric-grid { grid-template-columns: repeat(4, 1fr); } }
+  .metric-grid.cols5 { grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 600px) { .metric-grid.cols5 { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 860px) { .metric-grid.cols5 { grid-template-columns: repeat(5, 1fr); } }
+  .metric-box { background: var(--fill); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .metric-box .k { font-size: 12px; color: var(--quiet); font-weight: 600; display: flex; align-items: center; gap: 5px; }
+  .metric-box .v { font-size: 18px; font-weight: 700; }
+  .metric-box .d { font-size: 12px; color: var(--quiet); line-height: 1.4; }
+  .metric-box.wide { grid-column: span 2; }
+  @media (min-width: 860px) { .metric-box.wide { grid-column: span 1; } }
+
+  .chip-section-title { font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: .04em; margin: 2px 0 6px; }
+  .chip-section-note { font-size: 12px; color: var(--quiet); margin: 0 0 10px; line-height: 1.5; }
+  .chip-group-title { font-size: 12px; font-weight: 700; color: var(--quiet); margin: 4px 0 6px; }
+  .concern-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  @media (min-width: 600px) { .concern-grid { grid-template-columns: repeat(3, 1fr); } }
+  .concern-btn {
+    background: var(--fill); color: var(--text); border-radius: 13px; padding: 10px 12px;
+    text-align: left; min-height: 50px; font-size: 13px; font-weight: 600; line-height: 1.35;
+    border: 1.5px solid transparent;
+  }
+  .concern-btn.on { background: var(--gold-bg); border-color: var(--gold); color: var(--text); }
+  .auto-chip {
+    display: inline-block; vertical-align: middle; margin-left: 6px; padding: 1px 6px;
+    border-radius: 999px; font-size: 10px; font-weight: 700; letter-spacing: .02em;
+    background: var(--gold); color: var(--card); white-space: nowrap;
+  }
+  .analysis-card.auto-hint { box-shadow: inset 0 0 0 1.5px var(--gold); }
+
+  .analysis-card { background: var(--fill); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 6px; }
+  .analysis-card .title { font-size: 14px; font-weight: 700; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .tag { font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--card); color: var(--gold); white-space: nowrap; }
+  .analysis-card .line { font-size: 13px; line-height: 1.55; color: var(--text); }
+  .analysis-card .line b { color: var(--quiet); font-weight: 600; }
+
+  .report-pre {
+    background: var(--fill); border-radius: 14px; padding: 14px;
+    font-size: 13px; line-height: 1.65; white-space: pre-wrap; margin: 0;
+    user-select: text; -webkit-user-select: text; overflow-x: auto;
+  }
+  .notice {
+    background: var(--warn-bg); color: var(--warn); border-radius: 12px;
+    padding: 11px 13px; font-size: 12px; line-height: 1.55;
+  }
+
+  .consult-block {
+    background: var(--fill); border-radius: 14px; padding: 14px;
+    display: flex; flex-direction: column; gap: 10px;
+    border: 1px solid var(--line);
+  }
+  .consult-block h3 { margin: 0; font-size: 14px; font-weight: 700; }
+  .consult-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 600px) { .consult-grid { grid-template-columns: 1fr 1fr; } }
+  .consult-item {
+    background: var(--card); border-radius: 13px; padding: 12px;
+    display: flex; flex-direction: column; gap: 7px; border: 1px solid var(--line); min-width: 0;
+  }
+  .consult-tag { font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: .02em; }
+  .consult-kakao {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center;
+    background: var(--key); color: var(--on-key); border-radius: 11px;
+    min-height: 44px; padding: 8px 12px; font-size: 13px; font-weight: 700;
+    text-decoration: none; line-height: 1.35;
+  }
+  .consult-tel {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 40px; border-radius: 11px; padding: 6px 12px; font-size: 13px; font-weight: 600;
+    text-decoration: none; color: var(--text); background: var(--fill); border: 1px solid var(--line);
+  }
+  .consult-kakao:hover, .consult-tel:hover { opacity: .9; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom));
+    transform: translateX(-50%); background: #241C17; color: #F7F1E6;
+    padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    opacity: 0; pointer-events: none; transition: opacity 180ms ease; z-index: 60;
+    max-width: calc(100vw - 32px); text-align: center;
+  }
+  .toast.show { opacity: 1; }
+
+  .hist-item { background: var(--fill); border-radius: 13px; padding: 12px 14px; display: flex; flex-direction: column; gap: 5px; }
+  .hist-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .hist-del { background: transparent; color: var(--quiet); min-height: 32px; padding: 0 8px; font-size: 12px; }
+
+  .pagefoot { padding: 16px 4px 8px; font-size: 12px; color: var(--quiet); line-height: 1.6; display: flex; flex-direction: column; gap: 4px; }
+  .pagefoot a { color: var(--gold); text-decoration: none; font-weight: 600; }
+  @media (max-width: 420px) {
+    .hero { padding: 16px 14px 14px; }
+    .card { padding: 14px; }
+    .priv-pill { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<div class="topbar">
+  <a class="home-back" href="/">← baliness81.com 홈으로 돌아가기</a>
+  <span class="top-brand">BALINESS</span>
+</div>
+
+<main id="main" class="wrap">
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <p class="eyebrow">BALINESS · SELF BALANCE CHECK</p>
+        <h1>나의 균형 상태 체크하기</h1>
+        <p class="hero-sub">얼굴 정면 사진을 올리면 AI가 478개 기준점으로 좌우 기울기와 높은 쪽을 자동으로 측정하고, 전신 정면 사진으로 귀·어깨·골반·무릎 균형을 확인하는 무료 셀프 체크 도구입니다.</p>
+      </div>
+      <span class="priv-pill">사진 저장 안 함 · 서버 전송 없음</span>
+    </div>
+    <p class="privacy-line">올린 사진은 이 기기 브라우저 화면에서만 열리며, 서버로 전송되거나 어디에도 저장되지 않습니다. AI 기준점 분석도 브라우저 안에서만 계산됩니다.</p>
+  </section>
+
+  <nav class="tabs" aria-label="체크 단계">
+    <button class="tab active" data-tab="measure" onclick="switchTab('measure')">1. 사진 · 측정</button>
+    <button class="tab" data-tab="concern" onclick="switchTab('concern')">2. 고민 · 근육</button>
+    <button class="tab" data-tab="report" onclick="switchTab('report')">3. 리포트 · 기록</button>
+  </nav>
+
+  <!-- TAB 1 -->
+  <section id="panel-measure" style="display:flex;flex-direction:column;gap:12px;">
+    <div class="card">
+      <div class="slot-switch" role="group" aria-label="사진 종류 선택">
+        <button class="slot-btn active" id="slot-neutral" onclick="setSlot('neutral')">무표정 정면</button>
+        <button class="slot-btn" id="slot-smile" onclick="setSlot('smile')">웃기 · 표정 정면</button>
+        <button class="slot-btn" id="slot-body" onclick="setSlot('body')">전신 정면</button>
+      </div>
+
+      <div class="upload-bar">
+        <label class="file-label">
+          <span id="fileLabelText">사진 선택 / 촬영</span>
+          <input type="file" accept="image/*" id="photoInput" onchange="handlePhoto(this)">
+        </label>
+        <button class="btn-fill" onclick="autoAlign()" id="autoBtn">자동 맞춤</button>
+        <button class="btn-fill" onclick="toggleGrid()" id="gridBtn">격자 숨김</button>
+      </div>
+      <div class="auto-status" id="autoStatus" role="status" aria-live="polite"></div>
+      <div class="align-bar" id="alignBar">
+        <div class="align-row"><span>확대</span><input type="range" id="zoomRange" min="1" max="3" step="0.05" value="1" oninput="updateTransform()" aria-label="확대"></div>
+        <div class="align-row"><span>좌우</span><input type="range" id="panXRange" min="-40" max="40" step="0.5" value="0" oninput="updateTransform()" aria-label="좌우 이동"></div>
+        <div class="align-row"><span>상하</span><input type="range" id="panYRange" min="-40" max="40" step="0.5" value="0" oninput="updateTransform()" aria-label="상하 이동"></div>
+        <div style="display:flex; gap:6px;">
+          <button class="btn-fill" style="flex:1; min-height:36px; font-size:12px;" onclick="resetTransform()">원본 크기로</button>
+          <button class="btn-fill" style="flex:1; min-height:36px; font-size:12px;" onclick="resetPoints()">기준점 초기화</button>
+        </div>
+      </div>
+
+      <div class="stage-wrap" id="stageWrap">
+        <div class="stage-empty" id="stageEmpty">
+          <strong>얼굴 정면 사진을 올려 주세요</strong>
+          <span>① 고개를 반듯하게 정면으로 두고 눈높이에서 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.</span>
+        </div>
+        <div class="stage-canvas-box" id="stageBox">
+          <div id="imgLayer">
+            <img id="stageImg" alt="업로드한 정면 사진">
+          </div>
+          <svg class="stage-svg" id="stageSvg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+
+      <div class="legend-row" id="legendRow"></div>
+      <p class="sub" id="slotGuide"></p>
+    </div>
+
+    <div class="card">
+      <h2>측정 결과 <span id="slotLabel" style="color:var(--gold); font-size:13px; font-weight:600;">무표정 정면</span></h2>
+      <div class="metric-grid" id="metricGrid"></div>
+      <p class="sub">※ 사진 속 <b>왼쪽 = 회원의 오른쪽</b>, 사진 속 <b>오른쪽 = 회원의 왼쪽</b>(거울 아닌 일반 카메라 정면 기준)으로 안내해요. <b>전신 정면</b>도 같은 기준으로 계산합니다.</p>
+    </div>
+  </section>
+
+  <!-- TAB 2 -->
+  <section id="panel-concern" style="display:none; flex-direction:column; gap:12px;">
+    <div class="card">
+      <h2>회원이 말한 고민을 눌러 주세요</h2>
+      <p class="sub">여러 개를 함께 선택할 수 있어요. 누르는 즉시 연관 근육 그룹과 흔한 생활 습관이 아래에 정리됩니다. 자동 측정에서 추천된 고민은 <b>자동</b> 표시가 붙고, 눌러서 해제하거나 다른 고민을 더할 수 있어요.</p>
+      <div id="concernGroups"></div>
+    </div>
+
+    <div class="card">
+      <h2>연관 근육 그룹 · 생활 습관 분석</h2>
+      <div id="analysisList" style="display:flex;flex-direction:column;gap:10px;"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3 -->
+  <section id="panel-report" style="display:none; flex-direction:column; gap:12px;">
+    <div class="card">
+      <h2>회원 상담 메모</h2>
+      <div style="display:grid; grid-template-columns:1fr; gap:8px;">
+        <input type="text" id="memberName" placeholder="회원명 또는 별칭 (예: 김○○ 님)" oninput="saveDraft()">
+        <textarea id="counselMemo" placeholder="관찰한 내용, 다음에 같이 볼 부위, 권장 홈루틴 메모를 적어 주세요." oninput="saveDraft()"></textarea>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>회원 전달용 요약 리포트</h2>
+      <pre class="report-pre" id="reportText"></pre>
+      <p class="sub" style="margin-top:-4px;">위 요약 박스를 <b>길게 눌러 선택</b>해 복사하거나, 아래 <b>요약 리포트 복사</b> 버튼을 눌러 복사하세요.</p>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        <button class="btn-key" onclick="copyReport()">요약 리포트 복사</button>
+        <button class="btn-fill" onclick="saveRecord()">기록 저장 (사진 제외)</button>
+      </div>
+      <div class="notice">
+        비의료 웰니스 참고 안내: 이 도구의 선·수치·근육 매칭은 질환의 진단이나 의료적 판단이 아닙니다. 일상 속 습관과 좌우 균형을 눈으로 확인하는 참고 도구입니다. 갑작스러운 한쪽 얼굴 저림·감각 저하·처짐이나 심한 통증이 느껴지면 의료기관 진료를 먼저 받아 보세요.
+      </div>
+
+      <div class="consult-block" aria-label="상담으로 이어가기">
+        <h3>체크 결과를 가지고 상담받고 싶다면</h3>
+        <p class="sub" style="margin:0;">카카오톡 채널을 누르면 바로 연결됩니다. 결과 화면을 보여 주시면 상담이 더 빨라요.</p>
+        <div class="consult-grid">
+          <div class="consult-item">
+            <span class="consult-tag">용산 본점 · 운영 중</span>
+            <a class="consult-kakao" href="https://pf.kakao.com/_NXAxdG" target="_blank" rel="noopener">카카오톡 채널 발리너스용산 열기 →</a>
+            <a class="consult-tel" href="tel:010-8054-1122">전화 상담 010-8054-1122</a>
+          </div>
+          <div class="consult-item">
+            <span class="consult-tag">이태원점 · 2027년 2월 22일 오픈 예정</span>
+            <a class="consult-kakao" href="https://pf.kakao.com/_xjarvX" target="_blank" rel="noopener">카카오톡 채널 발리너스 열기 →</a>
+            <a class="consult-tel" href="tel:010-4317-1960">전화 상담 010-4317-1960</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>저장된 상담 기록 <span id="histCount" style="font-size:13px; color:var(--quiet); font-weight:500"></span></h2>
+      <p class="sub">사진은 저장하지 않고, 수치 · 선택 고민 · 메모만 이 기기 브라우저 안에 보관해요.</p>
+      <div id="histList" style="display:flex;flex-direction:column;gap:8px;"></div>
+    </div>
+  </section>
+
+  <footer class="pagefoot">
+    <span>발리너스 BALINESS · 용산 본점 · 이태원점(2027년 2월 22일 오픈 예정)</span>
+    <span>이 페이지는 무료 비의료 웰니스 참고 도구이며, <a href="/">baliness81.com 홈</a>에서 발리너스 안내를 볼 수 있습니다.</span>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const FACE_PARTS = [
+  { id: 'eye',   name: '눈꼬리',    color: '#2E6F9E', y: 38, lx: 34, rx: 66 },
+  { id: 'cheek', name: '광대 · 볼', color: '#A98249', y: 51, lx: 30, rx: 70 },
+  { id: 'lip',   name: '입꼬리',    color: '#B05A5A', y: 63, lx: 40, rx: 60 },
+  { id: 'jaw',   name: '턱선',      color: '#5A6B4D', y: 74, lx: 33, rx: 67 }
+];
+
+const BODY_PARTS = [
+  { id: 'ear',      name: '귀',   color: '#2E6F9E', y: 16, lx: 42, rx: 58 },
+  { id: 'shoulder', name: '어깨', color: '#A98249', y: 25, lx: 27, rx: 73 },
+  { id: 'pelvis',   name: '골반', color: '#B05A5A', y: 49, lx: 37, rx: 63 },
+  { id: 'knee',     name: '무릎', color: '#5A6B4D', y: 72, lx: 38, rx: 62 }
+];
+
+const SLOTS = {
+  neutral: {
+    label: '무표정 정면', kind: 'face', parts: FACE_PARTS,
+    emptyTitle: '얼굴 정면 사진을 올려 주세요',
+    emptyHelp: '① 고개를 반듯하게 정면으로 두고 눈높이에서 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    guide: '점을 손가락으로 끌어서 양쪽 <b>눈꼬리 · 광대/볼 · 입꼬리 · 턱선</b> 위에 놓아 보세요. 얼굴이 한쪽에 치우쳐 있으면 <b>자동 맞춤</b>을 누르거나 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 격자 중앙에 맞춰 주세요.',
+    autoGuide: 'AI가 얼굴 기준점 478개를 찾아 <b>눈꼬리 · 눈썹 · 광대·볼 · 입꼬리 · 턱 끝</b>을 자동으로 측정했어요. 필요하면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 사진 위치만 다듬을 수 있어요.',
+    upload: '사진 선택 / 촬영',
+    loaded: '사진을 불러왔어요. AI가 얼굴 기준점을 찾고 있어요.'
+  },
+  smile: {
+    label: '웃기 · 표정 정면', kind: 'face', parts: FACE_PARTS,
+    emptyTitle: '웃는 얼굴 정면 사진을 올려 주세요',
+    emptyHelp: '① 무표정 사진과 같은 자리에서, 같은 각도로 자연스럽게 웃으며 촬영해 주세요.<br>② 올리면 AI가 478개 얼굴 기준점을 찾아 자동으로 측정해 드려요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    guide: '점을 손가락으로 끌어서 양쪽 <b>눈꼬리 · 광대/볼 · 입꼬리 · 턱선</b> 위에 놓아 보세요. 무표정 사진과 비교하면 표정이 움직일 때 차이가 커지는 부위를 찾기 쉬워요.',
+    autoGuide: 'AI가 얼굴 기준점 478개로 <b>웃는 표정</b>의 좌우 기울기를 자동 측정했어요. 무표정 사진 결과와 비교해 보세요. 필요하면 아래 슬라이더로 사진 위치만 다듬을 수 있어요.',
+    upload: '사진 선택 / 촬영',
+    loaded: '사진을 불러왔어요. AI가 얼굴 기준점을 찾고 있어요.'
+  },
+  body: {
+    label: '전신 정면', kind: 'body', parts: BODY_PARTS,
+    emptyTitle: '전신 정면 사진을 올려 주세요',
+    emptyHelp: '① 머리부터 발목까지 모두 나오게, 정면을 보고 반듯하게 서 주세요.<br>② 팔은 몸 옆에 편히 두고, 카메라는 허리 높이에서 정면으로 맞춰 주세요.<br>③ 올린 사진은 이 기기 브라우저 화면에서만 열리며, 어디에도 저장되거나 전송되지 않아요.',
+    guide: '점을 손가락으로 끌어서 양쪽 <b>귀 · 어깨 · 골반 · 무릎</b> 위에 놓아 보세요. 전신이 한쪽에 치우쳐 있으면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 중앙선에 맞춰 주세요.',
+    autoGuide: '점을 손가락으로 끌어서 양쪽 <b>귀 · 어깨 · 골반 · 무릎</b> 위에 놓아 보세요. 전신이 한쪽에 치우쳐 있으면 아래 <b>확대 · 좌우 · 상하</b> 슬라이더로 중앙선에 맞춰 주세요.',
+    upload: '사진 선택 / 촬영',
+    loaded: '전신 사진을 불러왔어요. 기준점을 귀·어깨·골반·무릎에 맞춰 주세요.'
+  }
+};
+
+const CONCERNS = [
+  {
+    id: 'eye_r_small', group: '눈 · 눈썹', label: '오른쪽 눈이 더 작아 보여요',
+    muscles: '오른쪽 눈둘레근(긴장) · 왼쪽 이마근(보상 상승)',
+    habits: '오른쪽으로 찡그리며 화면 보기, 한쪽 눈으로 스마트폰 가까이 보기, 오른쪽 옆으로 누워 자기',
+    tip: '거울 앞에서 양쪽 눈을 부드럽게 감았다 뜨며 힘을 빼고, 관자놀이 주변을 가볍게 쓸어 긴장을 낮춰 보세요.'
+  },
+  {
+    id: 'eye_l_small', group: '눈 · 눈썹', label: '왼쪽 눈이 더 작아 보여요',
+    muscles: '왼쪽 눈둘레근(긴장) · 오른쪽 이마근(보상 상승)',
+    habits: '왼쪽 눈 찡그리기, 빛이 한쪽에서만 들어오는 자리에서 오래 작업하기, 왼쪽으로 눕기',
+    tip: '작업 시 조명과 모니터 정면을 맞추고, 1시간마다 양쪽 눈 주변에 따뜻한 손바닥을 10초간 대어 쉬어 주세요.'
+  },
+  {
+    id: 'brow_r_up', group: '눈 · 눈썹', label: '오른쪽 눈썹이 더 올라가요',
+    muscles: '오른쪽 이마근(과사용) · 왼쪽 눈썹주름근(수축)',
+    habits: '놀라거나 말할 때 오른쪽 눈썹만 들어 올리는 습관, 한쪽 앞머리·시야를 의식하는 습관',
+    tip: '말할 때 이마에 힘을 빼는 연습과 함께, 미간에서 헤어라인 쪽으로 손끝을 가볍게 미끄러뜨려 보세요.'
+  },
+  {
+    id: 'brow_l_up', group: '눈 · 눈썹', label: '왼쪽 눈썹이 더 올라가요',
+    muscles: '왼쪽 이마근(과사용) · 오른쪽 눈썹주름근(수축)',
+    habits: '왼쪽 눈을 크게 뜨려 이마를 쓰는 버릇, 고개가 오른쪽으로 살짝 기울어 보상하는 자세',
+    tip: '턱을 살짝 당겨 고개 수평을 맞추고, 양쪽 눈썹 위를 가볍게 누르지 말고 천천히 호흡하며 힘을 빼 보세요.'
+  },
+  {
+    id: 'cheek_r_big', group: '광대 · 볼', label: '오른쪽 볼 · 광대가 더 커 보여요',
+    muscles: '오른쪽 볼근 · 광대근(긴장) · 교근(부피감)',
+    habits: '오른쪽으로만 음식 씹기, 오른쪽 턱 괴기, 오른쪽 볼을 베개에 오래 대고 자기',
+    tip: '식사할 때 반대쪽으로도 천천히 번갈아 씹어 보고, 하루에 몇 번씩 어금니 사이를 살짝 떼어 긴장을 풀어 주세요.'
+  },
+  {
+    id: 'cheek_l_big', group: '광대 · 볼', label: '왼쪽 볼 · 광대가 더 커 보여요',
+    muscles: '왼쪽 볼근 · 광대근(긴장) · 교근(부피감)',
+    habits: '왼쪽으로만 음식 씹기, 왼쪽 턱 괴기, 왼쪽 옆으로 눕는 수면 습관',
+    tip: '잠들 때 천장을 보고 눕는 시간을 늘리고, 입을 가볍게 반쯤 열어 볼 안쪽 긴장을 내려놓는 습관을 만들어 보세요.'
+  },
+  {
+    id: 'lip_r_up', group: '입꼬리 · 입 주변', label: '오른쪽 입꼬리가 더 올라가요',
+    muscles: '오른쪽 큰광대근 · 입꼬리올림근(우세) · 왼쪽 입꼬리내림근(긴장)',
+    habits: '한쪽으로만 미소 짓기, 전화기를 오른쪽 어깨에 끼고 통화하기, 오른쪽으로 비스듬히 말하기',
+    tip: '거울 앞에서 입을 다문 채 양쪽 입꼬리를 같은 속도로 천천히 올렸다 내리는 가벼운 거울 연습이 도움 돼요.'
+  },
+  {
+    id: 'lip_l_up', group: '입꼬리 · 입 주변', label: '왼쪽 입꼬리가 더 올라가요',
+    muscles: '왼쪽 큰광대근 · 입꼬리올림근(우세) · 오른쪽 입꼬리내림근(긴장)',
+    habits: '왼쪽으로만 웃거나 말하기, 턱을 왼쪽으로 살짝 미는 습관, 왼쪽만 주로 쓰는 저작 습관',
+    tip: '입술을 가볍게 모아 "오-이" 발음을 천천히 반복하며 양쪽 볼과 입꼬리 움직임이 비슷한지 거울로 살피세요.'
+  },
+  {
+    id: 'jaw_r_wide', group: '턱선 · 하관', label: '오른쪽 턱선이 더 넓어 보여요',
+    muscles: '오른쪽 교근(씹는 근육) · 안쪽날개근 긴장',
+    habits: '질긴 음식·오징어를 오른쪽으로만 씹기, 집중할 때 오른쪽 어금니 꽉 물기',
+    tip: '집중할 때 "입술은 닫고, 위아래 이빨은 살짝 떼기" 메모를 모니터에 붙여 두면 습관 교정에 아주 좋아요.'
+  },
+  {
+    id: 'jaw_l_wide', group: '턱선 · 하관', label: '왼쪽 턱선이 더 넓어 보여요',
+    muscles: '왼쪽 교근(씹는 근육) · 안쪽날개근 긴장',
+    habits: '왼쪽 저작 편중, 수면 중 이 악물기, 왼쪽 손바닥으로 턱 받치기',
+    tip: '따뜻한 물수건을 귀 아래에서 턱선 방향으로 가볍게 대고, 턱 힘을 뺀 채 코로 천천히 5번 호흡해 보세요.'
+  },
+  {
+    id: 'chin_shift', group: '턱선 · 하관', label: '턱 끝이 한쪽으로 쏠려 보여요',
+    muscles: '좌우 외측날개근 · 목 빗근(흉쇄유돌근) 비대칭 긴장',
+    habits: '다리 꼬기, 한쪽 어깨에 가방 메기, 고개를 돌린 채 모니터 보기',
+    tip: '얼굴만 보지 말고 어깨 높이와 목 긴장까지 함께 살펴, 좌우 고개 돌림이 편한 쪽과 뻣뻣한 쪽을 비교해 보세요.'
+  },
+  {
+    id: 'expr_uneven', group: '표정 움직임', label: '웃을 때 한쪽만 더 많이 움직여요',
+    muscles: '표정근 좌우 협응 차이 (눈둘레근 · 광대근 · 볼근)',
+    habits: '무의식적 한쪽 표정 습관, 사진 찍을 때 한쪽 각도만 고수하기',
+    tip: '무표정 사진과 활짝 웃는 사진을 나란히 두고 어느 부위에서 차이가 커지는지 보면 생활 습관을 찾기 쉬워요.'
+  }
+];
+
+const BODY_CONCERNS = [
+  {
+    id: 'body_shoulder', group: '어깨 · 목', label: '오른쪽/왼쪽 어깨가 더 올라가요',
+    muscles: '위쪽 등세모근 · 어깨올림근의 좌우 긴장 차이, 올라간 쪽과 내려간 쪽의 좌우 균형',
+    habits: '한쪽 어깨에만 가방 메기, 한 팔로만 마우스·스마트폰 들기, 팔꿈치를 한쪽에 기대 앉기',
+    tip: '거울 앞에서 양어깨를 천천히 올렸다 내리며 같은 높이를 느껴 보고, 무거운 가방은 양쪽으로 나눠 메 보세요.'
+  },
+  {
+    id: 'body_head', group: '어깨 · 목', label: '목·머리가 한쪽으로 기울어 보여요',
+    muscles: '목빗근(흉쇄유돌근) · 목척주근의 좌우 긴장 차이, 위쪽 등세모근',
+    habits: '모니터를 돌린 채 보기, 한쪽으로 기대어 앉기, 같은 방향으로 옆으로 누워 자기',
+    tip: '화면을 정면으로 두고, 목을 좌우로 천천히 번갈아 돌려 편한 쪽과 뻣뻣한 쪽을 비교해 보세요.'
+  },
+  {
+    id: 'body_pelvis', group: '골반 · 허리', label: '한쪽 골반이 더 높거나 튀어나와 보여요',
+    muscles: '허리네모근 · 척추세움근의 좌우 긴장 차이, 볼기근(중둥근) 약화',
+    habits: '다리 꼬고 앉기, 지갑을 한쪽 뒷주머니에 넣고 앉기, 한쪽 다리에 체중을 싣고 서 있기',
+    tip: '지갑은 가방으로 옮기고, 앉을 때 두 다리를 나란히 두어 골반이 기울지 않게 해 보세요.'
+  },
+  {
+    id: 'body_knee', group: '무릎 · 다리', label: '양쪽 무릎 방향·높이가 달라 보여요',
+    muscles: '넙다리곧은근 · 안쪽넓은근의 좌우 긴장 차이, 볼기근(중둥근) 안정성',
+    habits: '한쪽 다리에 체중을 싣고 서기, 계단을 한쪽 발로만 주로 오르기, 양반다리 오래 앉기',
+    tip: '서 있을 때 양발에 체중을 반반 나눠 보고, 무릎이 발끝 방향을 따라가는지 거울로 확인해 보세요.'
+  },
+  {
+    id: 'body_weight', group: '걸음 · 습관', label: '서 있을 때 한쪽 다리에만 체중을 기대요',
+    muscles: '볼기근(중둥근) 좌우 지구력 차이, 종아리근 · 발목 안정근',
+    habits: '주방·화장대 앞에서 한 다리로 기대 서기, 아이·가방을 한쪽으로만 들기, 굽 높은 신발 오래 신기',
+    tip: '서 있을 때 양발을 어깨너비로 두고 체중이 반반인지 느껴 보고, 기대어 서는 자리를 의자로 바꿔 보세요.'
+  },
+  {
+    id: 'body_gait', group: '걸음 · 습관', label: '걸을 때 치마·바지가 한쪽으로 돌아가요',
+    muscles: '볼기근 · 골반 돌림 근육의 좌우 협응 차이, 허리네모근',
+    habits: '한쪽만 밀어 걷기, 한쪽 신발만 굽이 닳도록 걷기, 한 방향으로만 계단·경사 오르기',
+    tip: '신발 바닥 닳은 곳을 좌우로 비교해 보고, 평평한 길에서 보폭과 팔 흔들기를 양쪽 같게 걸어 보세요.'
+  }
+];
+
+const ALL_CONCERNS = CONCERNS.concat(BODY_CONCERNS);
+
+let activeSlot = 'neutral';
+let showGrid = true;
+const photos = { neutral: null, smile: null, body: null };
+const ratios = { neutral: 1, smile: 1, body: 1 };
+const transforms = {
+  neutral: { zoom: 1, x: 0, y: 0 },
+  smile: { zoom: 1, x: 0, y: 0 },
+  body: { zoom: 1, x: 0, y: 0 }
+};
+// AI(Face Landmarker 478) auto measurement per face slot: { lm, metrics, concernIds, tilt, transform, statusMsg }
+const autoRes = { neutral: null, smile: null, body: null };
+let autoIds = [];
+
+let landmarker = null;
+let landmarkerPromise = null;
+
+function setSvgViewBox() {
+  const svg = document.getElementById('stageSvg');
+  const h = Math.round(100 * (ratios[activeSlot] || 1));
+  svg.setAttribute('viewBox', '0 0 100 ' + h);
+  return h;
+}
+
+function defaultPts(slot) {
+  const o = {};
+  const sH = 100 * (ratios[slot] || 1);
+  SLOTS[slot].parts.forEach(p => {
+    const sy = (p.y / 100) * sH;
+    o[p.id] = { l: { x: p.lx, y: sy }, r: { x: p.rx, y: sy } };
+  });
+  return o;
+}
+const pts = {
+  neutral: defaultPts('neutral'),
+  smile: defaultPts('smile'),
+  body: defaultPts('body')
+};
+
+let selectedConcerns = [];
+try { selectedConcerns = JSON.parse(localStorage.getItem('fb_concerns') || '[]'); } catch (e) { selectedConcerns = []; }
+selectedConcerns = selectedConcerns.filter(id => ALL_CONCERNS.some(c => c.id === id));
+
+let dragging = null;
+
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => el.classList.remove('show'), 2400);
+}
+
+function switchTab(t) {
+  document.querySelectorAll('.tab').forEach(b => {
+    const on = b.dataset.tab === t;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  ['measure', 'concern', 'report'].forEach(k => {
+    document.getElementById('panel-' + k).style.display = (k === t) ? 'flex' : 'none';
+  });
+  if (t === 'report') renderReport();
+}
+
+function refreshSlotUI() {
+  const cfg = SLOTS[activeSlot];
+  const auto = autoRes[activeSlot];
+  document.getElementById('stageEmpty').innerHTML = '<strong>' + cfg.emptyTitle + '</strong><span>' + cfg.emptyHelp + '</span>';
+  if (auto) {
+    document.getElementById('legendRow').innerHTML =
+      '<span class="leg"><i class="dot" style="background:#2E6F9E"></i>눈꼬리</span>' +
+      '<span class="leg"><i class="dot" style="background:#7D5BA6"></i>눈썹</span>' +
+      '<span class="leg"><i class="dot" style="background:#A98249"></i>광대 · 볼</span>' +
+      '<span class="leg"><i class="dot" style="background:#B05A5A"></i>입꼬리</span>' +
+      '<span class="leg"><i class="dot" style="background:#5A6B4D"></i>턱 끝</span>';
+    document.getElementById('slotGuide').innerHTML = cfg.autoGuide;
+  } else {
+    document.getElementById('legendRow').innerHTML = cfg.parts.map(p =>
+      '<span class="leg"><i class="dot" style="background:' + p.color + '"></i>' + p.name + '</span>'
+    ).join('');
+    document.getElementById('slotGuide').innerHTML = cfg.guide;
+  }
+  document.getElementById('fileLabelText').textContent = cfg.upload;
+  document.getElementById('stageWrap').classList.toggle('stage-body', cfg.kind === 'body');
+  document.getElementById('slotLabel').textContent = cfg.label;
+  document.getElementById('stageImg').alt = cfg.kind === 'body' ? '업로드한 전신 정면 사진' : '업로드한 얼굴 정면 사진';
+}
+
+function setSlot(s) {
+  if (!SLOTS[s]) return;
+  activeSlot = s;
+  Object.keys(SLOTS).forEach(k => {
+    const b = document.getElementById('slot-' + k);
+    b.classList.toggle('active', k === s);
+    b.setAttribute('aria-pressed', k === s ? 'true' : 'false');
+  });
+  refreshSlotUI();
+  const auto = autoRes[s];
+  if (auto) showAutoStatus(auto.statusMsg, auto.tilt >= 4 ? 'warn' : 'ok');
+  else showAutoStatus('');
+  renderStage();
+  renderMetrics();
+}
+
+function showAutoStatus(msg, kind) {
+  const el = document.getElementById('autoStatus');
+  el.textContent = msg || '';
+  el.className = 'auto-status' + (kind ? ' ' + kind : '');
+  el.style.display = msg ? 'block' : 'none';
+}
+
+function updateTransform() {
+  const z = parseFloat(document.getElementById('zoomRange').value) || 1;
+  const x = parseFloat(document.getElementById('panXRange').value) || 0;
+  const y = parseFloat(document.getElementById('panYRange').value) || 0;
+  transforms[activeSlot] = { zoom: z, x: x, y: y };
+  document.getElementById('imgLayer').style.transform = 'translate(' + x + '%, ' + y + '%) scale(' + z + ')';
+  if (autoRes[activeSlot]) renderSvg();
+}
+
+function syncTransformUI() {
+  const t = transforms[activeSlot];
+  document.getElementById('zoomRange').value = Math.max(1, Math.min(3, t.zoom));
+  document.getElementById('panXRange').value = Math.max(-40, Math.min(40, t.x));
+  document.getElementById('panYRange').value = Math.max(-40, Math.min(40, t.y));
+  document.getElementById('imgLayer').style.transform = 'translate(' + t.x + '%, ' + t.y + '%) scale(' + t.zoom + ')';
+}
+
+function resetTransform() {
+  transforms[activeSlot] = { zoom: 1, x: 0, y: 0 };
+  syncTransformUI();
+  renderSvg();
+  showAutoStatus('원본 크기·위치로 되돌렸어요.', 'ok');
+}
+
+// ---------------------------------------------------------------------------
+// AI 얼굴 기준점 자동 측정 (MediaPipe Face Landmarker · 478 landmarks)
+// 모든 추론은 브라우저 안에서만 실행되며 사진은 어디로도 전송되지 않습니다.
+// ---------------------------------------------------------------------------
+async function loadLandmarker() {
+  if (landmarker) return landmarker;
+  if (!landmarkerPromise) {
+    landmarkerPromise = (async () => {
+      const sources = [
+        { bundle: '../assets/mediapipe/vision_bundle.mjs', wasm: '../assets/mediapipe/wasm', model: '../assets/mediapipe/face_landmarker.task' },
+        { bundle: 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/vision_bundle.mjs', wasm: 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm', model: 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task' }
+      ];
+      let lastErr = null;
+      for (const src of sources) {
+        try {
+          const mod = await import(src.bundle);
+          const fileset = await mod.FilesetResolver.forVisionTasks(src.wasm);
+          for (const delegate of ['GPU', 'CPU']) {
+            try {
+              const fl = await mod.FaceLandmarker.createFromOptions(fileset, {
+                baseOptions: { modelAssetPath: src.model, delegate: delegate },
+                runningMode: 'IMAGE',
+                numFaces: 1
+              });
+              return fl;
+            } catch (e) { lastErr = e; }
+          }
+        } catch (e) { lastErr = e; }
+      }
+      throw (lastErr || new Error('FaceLandmarker load failed'));
+    })();
+  }
+  try {
+    landmarker = await landmarkerPromise;
+    return landmarker;
+  } catch (e) {
+    landmarkerPromise = null;
+    throw e;
+  }
+}
+
+function lmToView(lm, i, z, tx, ty, sH) {
+  const nx = lm[i].x, ny = lm[i].y;
+  return {
+    x: 50 + (nx * 100 - 50) * z + tx,
+    y: sH / 2 + (ny * sH - sH / 2) * z + (ty * sH / 100)
+  };
+}
+
+function computeAutoFace(lm, W, H) {
+  const P = i => ({ x: lm[i].x * W, y: lm[i].y * H });
+
+  let minX = 1, maxX = 0, minY = 1, maxY = 0;
+  for (let i = 0; i < 468; i++) {
+    const l = lm[i];
+    if (l.x < minX) minX = l.x;
+    if (l.x > maxX) maxX = l.x;
+    if (l.y < minY) minY = l.y;
+    if (l.y > maxY) maxY = l.y;
+  }
+  const fw = Math.max(0.05, maxX - minX), fh = Math.max(0.05, maxY - minY);
+  const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+  const faceWpx = Math.max(1, fw * W);
+
+  function pair(a, b) {
+    const A = P(a), B = P(b);
+    const dx = Math.abs(A.x - B.x), dy = Math.abs(A.y - B.y);
+    const deg = Math.atan2(dy, dx) * 180 / Math.PI;
+    // 사진 왼쪽 = 회원 오른쪽. x가 작은 쪽이 회원 오른쪽.
+    const aIsMemberRight = A.x < B.x;
+    const aHigher = A.y < B.y;
+    const higher = (aIsMemberRight === aHigher) ? 'right' : 'left';
+    const similar = deg < 0.8;
+    return { deg: deg, higher: higher, similar: similar };
+  }
+
+  const eye = pair(263, 33);     // 바깥 눈꼬리
+  const brow = pair(300, 70);    // 눈썹
+  const cheek = pair(234, 454);  // 광대 · 볼
+  const lip = pair(291, 61);     // 입꼬리
+
+  // 좌우 볼 너비 차이 (%) — 코 중심(1) 기준
+  const p1 = P(1), p234 = P(234), p454 = P(454), p152 = P(152), p168 = P(168);
+  const rightCheek = p234.x < p454.x ? p234 : p454;
+  const leftCheek = p234.x < p454.x ? p454 : p234;
+  const wR = Math.abs(p1.x - rightCheek.x);
+  const wL = Math.abs(p1.x - leftCheek.x);
+  const diffPct = Math.abs(wR - wL) / Math.max(1, (wR + wL) / 2) * 100;
+  const wider = wR >= wL ? 'right' : 'left';
+
+  // 턱 끝 중심 편차 — 미간(168)·코(1) 수직선 대비 턱 끝(152)
+  let xRef;
+  if (Math.abs(p1.y - p168.y) > 1) {
+    xRef = p168.x + (p1.x - p168.x) * ((p152.y - p168.y) / (p1.y - p168.y));
+  } else {
+    xRef = (p168.x + p1.x) / 2;
+  }
+  const dxChin = p152.x - xRef;
+  const chinPct = dxChin / faceWpx * 100;
+  const chinMidY = (p168.y + p1.y) / 2;
+  const chinAngle = Math.atan2(Math.abs(dxChin), Math.max(1, Math.abs(p152.y - chinMidY))) * 180 / Math.PI;
+  // 사진 오른쪽(+) = 회원 왼쪽
+  const chinSide = dxChin > 0 ? 'left' : 'right';
+
+  const sideName = s => s === 'right' ? '회원 오른쪽' : '회원 왼쪽';
+  const pairNote = p => p.similar ? '수평 비슷' : sideName(p.higher) + '이 위';
+
+  const widthNote = diffPct < 1.5
+    ? '볼 너비 차이 ' + diffPct.toFixed(1) + '% (좌우 비슷)'
+    : '볼 너비 차이 ' + diffPct.toFixed(1) + '% (' + sideName(wider) + ' 넓음)';
+
+  const chinNear = Math.abs(chinPct) < 1.2 && chinAngle < 1.0;
+  const chinNote = chinNear ? '중심에 가까움' : sideName(chinSide) + '으로 치우침 (' + chinAngle.toFixed(1) + '°)';
+
+  const metrics = [
+    { key: 'eye',   name: '눈꼬리 기울기',    value: eye.deg.toFixed(1) + '°',   note: pairNote(eye),                    color: '#2E6F9E', wide: false },
+    { key: 'brow',  name: '눈썹 높이 기울기', value: brow.deg.toFixed(1) + '°',  note: pairNote(brow),                   color: '#7D5BA6', wide: false },
+    { key: 'cheek', name: '광대 · 볼 기울기', value: cheek.deg.toFixed(1) + '°', note: pairNote(cheek) + ' · ' + widthNote, color: '#A98249', wide: true },
+    { key: 'lip',   name: '입꼬리 기울기',    value: lip.deg.toFixed(1) + '°',   note: pairNote(lip),                    color: '#B05A5A', wide: false },
+    { key: 'chin',  name: '턱 끝 중심 편차', value: Math.abs(chinPct).toFixed(1) + '%', note: chinNote,              color: '#5A6B4D', wide: false }
+  ];
+
+  const tilt = eye.deg;
+
+  // 자동 추천 고민 (고개가 4° 이상 기울어진 사진은 좌우 비교가 왜곡되므로 추천을 보류)
+  const concernIds = [];
+  if (tilt < 4) {
+    if (!eye.similar && eye.deg >= 1.2) {
+      const lower = eye.higher === 'right' ? 'left' : 'right';
+      concernIds.push(lower === 'right' ? 'eye_r_small' : 'eye_l_small');
+    }
+    if (!brow.similar && brow.deg >= 1.2) {
+      concernIds.push(brow.higher === 'right' ? 'brow_r_up' : 'brow_l_up');
+    }
+    if (!cheek.similar && cheek.deg >= 1.2) {
+      concernIds.push(cheek.higher === 'right' ? 'cheek_r_big' : 'cheek_l_big');
+    } else if (diffPct >= 4) {
+      concernIds.push(wider === 'right' ? 'cheek_r_big' : 'cheek_l_big');
+    }
+    if (!lip.similar && lip.deg >= 1.2) {
+      concernIds.push(lip.higher === 'right' ? 'lip_r_up' : 'lip_l_up');
+    }
+    if (!chinNear && (Math.abs(chinPct) >= 1.5 || chinAngle >= 1.0)) {
+      concernIds.push('chin_shift');
+    }
+  }
+
+  // 자동 확대·중앙 정렬 (이마가 잘리지 않게 위아래 여백 확보, 슬라이더 범위 ±40% 안에서 맞춤)
+  const targetY = 0.54;
+  let z = Math.max(1, Math.min(0.72 / fw, 0.60 / fh, 3));
+  let tx = 0, ty = 0;
+  for (let i = 0; i < 80; i++) {
+    tx = (0.5 - cx) * 100 * z;
+    ty = 100 * (targetY - 0.5 - (cy - 0.5) * z);
+    if (Math.abs(tx) <= 40 && Math.abs(ty) <= 40) break;
+    if (z <= 1) { tx = Math.max(-40, Math.min(40, tx)); ty = Math.max(-40, Math.min(40, ty)); break; }
+    z = Math.max(1, z - 0.05);
+  }
+  const transform = { zoom: Number(z.toFixed(2)), x: Number(tx.toFixed(1)), y: Number(ty.toFixed(1)) };
+
+  const statusMsg = '478개 얼굴 기준점으로 자동 측정을 마쳤어요.' + (tilt >= 4 ? ' 고개가 살짝 기울어진 사진이에요. 정면 촬영하면 더 정확해요. (기울기 보정 전이라 고민 자동 추천은 보류했어요)' : '');
+
+  return {
+    lm: lm.map(l => ({ x: l.x, y: l.y })),
+    metrics: metrics,
+    concernIds: concernIds,
+    tilt: tilt,
+    transform: transform,
+    statusMsg: statusMsg
+  };
+}
+
+function syncAutoConcerns() {
+  const prevAuto = autoIds;
+  const next = new Set();
+  ['neutral', 'smile'].forEach(s => {
+    if (autoRes[s] && autoRes[s].concernIds) autoRes[s].concernIds.forEach(id => next.add(id));
+  });
+  selectedConcerns = selectedConcerns.filter(id => !prevAuto.includes(id) || next.has(id));
+  next.forEach(id => { if (!selectedConcerns.includes(id)) selectedConcerns.push(id); });
+  autoIds = Array.from(next);
+  try { localStorage.setItem('fb_concerns', JSON.stringify(selectedConcerns)); } catch (e) {}
+  renderConcerns();
+}
+
+function applyAutoFace(slot, lm, W, H) {
+  const a = computeAutoFace(lm, W, H);
+  autoRes[slot] = a;
+  transforms[slot] = { zoom: a.transform.zoom, x: a.transform.x, y: a.transform.y };
+  if (slot !== activeSlot) { syncAutoConcerns(); return; }
+  syncTransformUI();
+  refreshSlotUI();
+  renderSvg();
+  renderMetrics();
+  syncAutoConcerns();
+  showAutoStatus(a.statusMsg, a.tilt >= 4 ? 'warn' : 'ok');
+}
+
+// 수동 fallback: 브라우저 FaceDetector → 피부톤 중심 추정 → 슬라이더 안내
+function waitImgReady(imgEl) {
+  if (imgEl.complete && imgEl.naturalWidth) return Promise.resolve();
+  return new Promise(res => {
+    imgEl.addEventListener('load', res, { once: true });
+    imgEl.addEventListener('error', res, { once: true });
+    setTimeout(res, 1500);
+  });
+}
+
+async function autoAlign(isFresh) {
+  const imgEl = document.getElementById('stageImg');
+  if (!photos[activeSlot]) {
+    showToast('먼저 사진을 올려 주세요.');
+    return;
+  }
+  const slot = activeSlot;
+
+  // 얼굴 슬롯: AI 자동 측정 다시 시도
+  if (SLOTS[slot].kind === 'face') {
+    await waitImgReady(imgEl);
+    if (!photos[slot] || !imgEl.naturalWidth) return;
+    ratios[slot] = (imgEl.naturalHeight / imgEl.naturalWidth) || ratios[slot] || 1;
+    showAutoStatus('AI가 얼굴 478개 기준점을 찾고 있어요...', 'loading');
+    let fl = null;
+    try { fl = await loadLandmarker(); } catch (e) { fl = null; }
+    if (slot !== activeSlot) return;
+    if (fl) {
+      try {
+        const res = fl.detect(imgEl);
+        const lms = res && res.faceLandmarks && res.faceLandmarks[0];
+        if (lms && lms.length >= 478) {
+          applyAutoFace(slot, lms, imgEl.naturalWidth, imgEl.naturalHeight);
+          return;
+        }
+      } catch (e) {}
+    }
+    autoRes[slot] = null;
+    refreshSlotUI();
+    await manualAlign(isFresh);
+    return;
+  }
+
+  await manualAlign(isFresh);
+}
+
+async function manualAlign(isFresh) {
+  const imgEl = document.getElementById('stageImg');
+  const slot = activeSlot;
+  await waitImgReady(imgEl);
+  if (!photos[slot] || !imgEl.naturalWidth) return;
+  ratios[slot] = (imgEl.naturalHeight / imgEl.naturalWidth) || ratios[slot] || 1;
+
+  if (slot === 'body') {
+    pts.body = defaultPts('body');
+    transforms.body = { zoom: 1, x: 0, y: 0 };
+    syncTransformUI();
+    renderSvg();
+    renderMetrics();
+    showAutoStatus('전신 격자를 중앙에 맞췄어요. 귀·어깨·골반·무릎 점을 살짝 다듬어 주세요.', 'ok');
+    return;
+  }
+
+  let detected = null;
+  if ('FaceDetector' in window) {
+    try {
+      const fd = new FaceDetector({ fastMode: false, maxDetectedFaces: 3 });
+      const faces = await fd.detect(imgEl);
+      if (faces && faces.length) {
+        faces.sort((a, b) => (b.boundingBox.width * b.boundingBox.height) - (a.boundingBox.width * a.boundingBox.height));
+        detected = faces[0];
+      }
+    } catch (e) { detected = null; }
+  }
+
+  if (detected && detected.boundingBox) {
+    const b = detected.boundingBox;
+    const nw = imgEl.naturalWidth, nh = imgEl.naturalHeight;
+    const fcx = (b.x + b.width / 2) / nw;
+    const fcy = (b.y + b.height / 2) / nh;
+    const fw = b.width / nw;
+    const desiredW = 0.56;
+    const zoom = Math.max(1, Math.min(2.8, desiredW / Math.max(0.18, fw)));
+    const panX = Math.max(-40, Math.min(40, (0.5 - fcx) * 100 * zoom));
+    const panY = Math.max(-40, Math.min(40, (0.5 - fcy) * 100 * zoom));
+    transforms[slot] = { zoom: Number(zoom.toFixed(2)), x: Number(panX.toFixed(1)), y: Number(panY.toFixed(1)) };
+    syncTransformUI();
+    pts[slot] = defaultPts(slot);
+    renderSvg();
+    renderMetrics();
+    showAutoStatus('얼굴 중심으로 자동 보정했어요. 아래 슬라이더로 살짝 다듬어 주세요.', 'warn');
+    return;
+  }
+
+  // Fallback: local skin-tone centroid estimation (browser canvas only, nothing is uploaded)
+  try {
+    const ratioNow = ratios[slot] || 1;
+    const cw = 96, ch = Math.max(48, Math.round(96 * ratioNow));
+    const cv = document.createElement('canvas');
+    cv.width = cw; cv.height = ch;
+    const ctx = cv.getContext('2d');
+    ctx.drawImage(imgEl, 0, 0, cw, ch);
+    const d = ctx.getImageData(0, 0, cw, ch).data;
+    let sumX = 0, sumY = 0, cnt = 0;
+    for (let y = Math.floor(ch * 0.12); y < Math.floor(ch * 0.72); y++) {
+      for (let x = Math.floor(cw * 0.1); x < Math.floor(cw * 0.9); x++) {
+        const i = (y * cw + x) * 4;
+        const r = d[i], g = d[i + 1], bl = d[i + 2];
+        if (r > 125 && g > 85 && bl > 60 && r > g && g > bl - 10 && (r - bl) > 25 && (r - bl) < 115) {
+          sumX += x / cw; sumY += y / ch; cnt++;
+        }
+      }
+    }
+    if (cnt > 120) {
+      const cxEst = sumX / cnt;
+      const cyEst = sumY / cnt;
+      const zoom = 1.45;
+      const panX = Math.max(-35, Math.min(35, (0.5 - cxEst) * 100));
+      const panY = Math.max(-35, Math.min(35, (0.45 - cyEst) * 100));
+      transforms[slot] = { zoom: zoom, x: Number(panX.toFixed(1)), y: Number(panY.toFixed(1)) };
+      syncTransformUI();
+      pts[slot] = defaultPts(slot);
+      renderSvg();
+      renderMetrics();
+      showAutoStatus('AI 얼굴 분석을 불러오지 못해 간단히 중심만 보정했어요. 아래 확대·좌우·상하 슬라이더로 얼굴을 격자 중앙에 맞춰 주세요.', 'warn');
+      return;
+    }
+  } catch (e) {}
+
+  pts[slot] = defaultPts(slot);
+  syncTransformUI();
+  renderSvg();
+  renderMetrics();
+  if (!isFresh) showAutoStatus('아래 확대·좌우·상하 슬라이더로 얼굴을 중앙선에 맞춰 주세요.', 'warn');
+}
+
+function resetPoints() {
+  pts[activeSlot] = defaultPts(activeSlot);
+  renderSvg();
+  renderMetrics();
+  showToast('기준점을 기본 위치로 돌렸어요.');
+}
+
+function toggleGrid() {
+  showGrid = !showGrid;
+  document.getElementById('gridBtn').textContent = showGrid ? '격자 숨김' : '격자 보기';
+  renderSvg();
+}
+
+function renderStage() {
+  const src = photos[activeSlot];
+  const empty = document.getElementById('stageEmpty');
+  const box = document.getElementById('stageBox');
+  const alignBar = document.getElementById('alignBar');
+  const imgEl = document.getElementById('stageImg');
+  if (!src) {
+    empty.style.display = 'flex';
+    box.style.display = 'none';
+    alignBar.style.display = 'none';
+    return;
+  }
+  empty.style.display = 'none';
+  box.style.display = 'block';
+  alignBar.style.display = 'flex';
+  syncTransformUI();
+  imgEl.onload = () => {
+    ratios[activeSlot] = (imgEl.naturalHeight / imgEl.naturalWidth) || 1;
+    setSvgViewBox();
+    renderSvg();
+    renderMetrics();
+  };
+  imgEl.src = src;
+  setSvgViewBox();
+  renderSvg();
+}
+
+function handlePhoto(input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const slot = activeSlot;
+  const reader = new FileReader();
+  reader.onload = e => {
+    const img = new Image();
+    img.onload = async () => {
+      ratios[slot] = (img.naturalHeight / img.naturalWidth) || 1;
+      photos[slot] = e.target.result;
+      transforms[slot] = { zoom: 1, x: 0, y: 0 };
+      pts[slot] = defaultPts(slot);
+      autoRes[slot] = null;
+      if (slot !== activeSlot) { syncAutoConcerns(); return; }
+      refreshSlotUI();
+      renderStage();
+      renderMetrics();
+      syncAutoConcerns();
+      showToast(SLOTS[slot].loaded);
+
+      if (SLOTS[slot].kind === 'body') {
+        await manualAlign(true);
+        return;
+      }
+
+      showAutoStatus('AI가 얼굴 478개 기준점을 찾고 있어요...', 'loading');
+      let fl = null;
+      try { fl = await loadLandmarker(); } catch (err) { fl = null; }
+      if (slot !== activeSlot) return;
+      if (fl) {
+        try {
+          const res = fl.detect(img);
+          const lms = res && res.faceLandmarks && res.faceLandmarks[0];
+          if (lms && lms.length >= 478) {
+            applyAutoFace(slot, lms, img.naturalWidth, img.naturalHeight);
+            return;
+          }
+          showAutoStatus('얼굴을 자동으로 찾지 못했어요. 아래 확대·좌우·상하 슬라이더로 얼굴을 격자 중앙에 맞춰 주세요.', 'warn');
+          await manualAlign(false);
+          return;
+        } catch (err) {}
+      }
+      showAutoStatus('AI 얼굴 분석을 불러오지 못했어요. 아래 확대·좌우·상하 슬라이더로 얼굴을 격자 중앙에 맞춰 주세요.', 'warn');
+      await manualAlign(false);
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+  input.value = '';
+}
+
+const AUTO_PAIRS = [
+  { a: 263, b: 33,  color: '#2E6F9E' }, // 눈꼬리
+  { a: 300, b: 70,  color: '#7D5BA6' }, // 눈썹
+  { a: 234, b: 454, color: '#A98249' }, // 광대 · 볼
+  { a: 291, b: 61,  color: '#B05A5A' }  // 입꼬리
+];
+
+function renderSvg() {
+  const svg = document.getElementById('stageSvg');
+  if (!photos[activeSlot]) { svg.innerHTML = ''; return; }
+  const sH = setSvgViewBox();
+  const auto = autoRes[activeSlot];
+  let html = '';
+
+  if (showGrid) {
+    for (let g = 10; g < 100; g += 10) {
+      html += '<line x1="' + g + '" y1="0" x2="' + g + '" y2="' + sH + '" stroke="rgba(255,255,255,0.28)" stroke-width="0.22"/>';
+    }
+    for (let g = 10; g < sH; g += 10) {
+      html += '<line x1="0" y1="' + g + '" x2="100" y2="' + g + '" stroke="rgba(255,255,255,0.28)" stroke-width="0.22"/>';
+    }
+  }
+  html += '<line x1="50" y1="0" x2="50" y2="' + sH + '" stroke="#E8C994" stroke-width="0.55" stroke-dasharray="1.6,1.2"/>';
+
+  if (auto) {
+    const t = transforms[activeSlot];
+    const lm = auto.lm;
+    const V = i => lmToView(lm, i, t.zoom, t.x, t.y, sH);
+    // 턱 끝 중심선: 미간(168) → 코(1) → 턱 끝(152)
+    const v168 = V(168), v1 = V(1), v152 = V(152);
+    html += '<line x1="' + v168.x + '" y1="' + v168.y + '" x2="' + v152.x + '" y2="' + v152.y + '" stroke="#5A6B4D" stroke-width="0.5" stroke-dasharray="1.1,1" stroke-opacity="0.9"/>';
+    AUTO_PAIRS.forEach(pr => {
+      const A = V(pr.a), B = V(pr.b);
+      html += '<line x1="' + A.x + '" y1="' + A.y + '" x2="' + B.x + '" y2="' + B.y + '" stroke="' + pr.color + '" stroke-width="0.72" stroke-opacity="0.95"/>';
+      [A, B].forEach(pt => {
+        html += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="2.1" fill="rgba(255,255,255,0.92)" stroke="' + pr.color + '" stroke-width="0.8"/>';
+      });
+    });
+    [v168, v1, v152].forEach((pt, idx) => {
+      html += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="' + (idx === 2 ? 2.4 : 2.1) + '" fill="rgba(255,255,255,0.92)" stroke="#5A6B4D" stroke-width="0.8"/>';
+    });
+    svg.innerHTML = html;
+    return;
+  }
+
+  const cfg = SLOTS[activeSlot];
+  const cur = pts[activeSlot];
+  cfg.parts.forEach(p => {
+    const l = cur[p.id].l, r = cur[p.id].r;
+    html += '<line x1="' + l.x + '" y1="' + l.y + '" x2="' + r.x + '" y2="' + r.y + '" stroke="' + p.color + '" stroke-width="0.72" stroke-opacity="0.92"/>';
+    ['l', 'r'].forEach(side => {
+      const pt = cur[p.id][side];
+      html += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="2.1" fill="rgba(255,255,255,0.92)" stroke="' + p.color + '" stroke-width="0.8" data-part="' + p.id + '" data-side="' + side + '" style="cursor:grab;"/>';
+      html += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="5.6" fill="transparent" data-part="' + p.id + '" data-side="' + side + '" style="cursor:grab;"/>';
+    });
+  });
+
+  svg.innerHTML = html;
+}
+
+const stageSvg = document.getElementById('stageSvg');
+function getSvgPos(e) {
+  const rect = stageSvg.getBoundingClientRect();
+  const sH = 100 * (ratios[activeSlot] || 1);
+  const x = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+  const y = Math.max(0, Math.min(sH, ((e.clientY - rect.top) / rect.height) * sH));
+  return { x: x, y: y };
+}
+stageSvg.addEventListener('pointerdown', e => {
+  const part = e.target.getAttribute('data-part');
+  const side = e.target.getAttribute('data-side');
+  if (!part || !side) return;
+  dragging = { part: part, side: side };
+  try { stageSvg.setPointerCapture(e.pointerId); } catch (err) {}
+});
+stageSvg.addEventListener('pointermove', e => {
+  if (!dragging) return;
+  e.preventDefault();
+  const pos = getSvgPos(e);
+  pts[activeSlot][dragging.part][dragging.side] = pos;
+  renderSvg();
+  renderMetrics();
+});
+stageSvg.addEventListener('pointerup', () => { dragging = null; });
+stageSvg.addEventListener('pointercancel', () => { dragging = null; });
+
+function calcPart(slot, p) {
+  const l = pts[slot][p.id].l; // photo left = member right
+  const r = pts[slot][p.id].r; // photo right = member left
+  const dx = r.x - l.x;
+  const dy = r.y - l.y; // already in aspect-correct viewBox units
+  const deg = Math.abs(dx) < 0.1 ? 0 : (Math.atan2(Math.abs(dy), Math.abs(dx)) * 180 / Math.PI);
+  let note = '수평 비슷';
+  if (Math.abs(dy) >= 0.8) {
+    note = l.y < r.y ? '회원 오른쪽이 위' : '회원 왼쪽이 위';
+  }
+  return { deg: deg.toFixed(1), note: note };
+}
+
+function renderMetrics() {
+  const grid = document.getElementById('metricGrid');
+  const auto = autoRes[activeSlot];
+  if (auto) {
+    grid.classList.add('cols5');
+    grid.innerHTML = auto.metrics.map(m =>
+      '<div class="metric-box' + (m.wide ? ' wide' : '') + '">' +
+        '<div class="k"><i class="dot" style="background:' + m.color + '"></i>' + m.name + '</div>' +
+        '<div class="v">' + m.value + '</div>' +
+        '<div class="d">' + m.note + '</div>' +
+      '</div>'
+    ).join('');
+    return;
+  }
+  grid.classList.remove('cols5');
+  const parts = SLOTS[activeSlot].parts;
+  if (!photos[activeSlot]) {
+    grid.innerHTML = parts.map(p =>
+      '<div class="metric-box">' +
+        '<div class="k"><i class="dot" style="background:' + p.color + '"></i>' + p.name + '</div>' +
+        '<div class="v">-</div>' +
+        '<div class="d">사진 업로드 전</div>' +
+      '</div>'
+    ).join('');
+    return;
+  }
+  grid.innerHTML = parts.map(p => {
+    const c = calcPart(activeSlot, p);
+    return '<div class="metric-box">' +
+        '<div class="k"><i class="dot" style="background:' + p.color + '"></i>' + p.name + '</div>' +
+        '<div class="v">' + c.deg + '°</div>' +
+        '<div class="d">' + c.note + '</div>' +
+      '</div>';
+  }).join('');
+}
+
+function renderConcernGroup(list) {
+  const groups = [];
+  list.forEach(c => { if (!groups.includes(c.group)) groups.push(c.group); });
+  return groups.map(g =>
+    '<div style="margin-bottom:10px;">' +
+      '<div class="chip-group-title">' + g + '</div>' +
+      '<div class="concern-grid">' +
+        list.filter(c => c.group === g).map(c => {
+          const on = selectedConcerns.includes(c.id);
+          const isAuto = autoIds.includes(c.id) && on;
+          return '<button class="concern-btn ' + (on ? 'on' : '') + '" aria-pressed="' + (on ? 'true' : 'false') + '" onclick="toggleConcern(\'' + c.id + '\')">' + c.label + (isAuto ? '<span class="auto-chip">자동</span>' : '') + '</button>';
+        }).join('') +
+      '</div>' +
+    '</div>'
+  ).join('');
+}
+
+function renderConcerns() {
+  document.getElementById('concernGroups').innerHTML =
+    '<div class="chip-section-title">얼굴 고민 · 12가지</div>' +
+    '<p class="chip-section-note">사진을 올리면 자동 측정 결과에 해당하는 고민이 <b>자동</b>으로 체크돼요. 눌러서 해제하거나 다른 고민을 더할 수 있어요.</p>' +
+    renderConcernGroup(CONCERNS) +
+    '<div class="chip-section-title" style="margin-top:14px">전신 고민 · 6가지</div>' +
+    renderConcernGroup(BODY_CONCERNS);
+
+  const list = document.getElementById('analysisList');
+  const picked = ALL_CONCERNS.filter(c => selectedConcerns.includes(c.id));
+  if (!picked.length) {
+    list.innerHTML = '<p class="sub">위 고민 버튼을 1개 이상 누르면, 관련 근육 그룹과 흔한 생활 습관이 여기에 정리돼요.</p>';
+    return;
+  }
+  list.innerHTML = picked.map(c =>
+    '<div class="analysis-card' + (autoIds.includes(c.id) ? ' auto-hint' : '') + '">' +
+      '<div class="title"><span>' + c.label + (autoIds.includes(c.id) ? ' <span class="auto-chip">자동</span>' : '') + '</span><span class="tag">' + c.group + '</span></div>' +
+      '<div class="line"><b>연관 근육:</b> ' + c.muscles + '</div>' +
+      '<div class="line"><b>흔한 습관:</b> ' + c.habits + '</div>' +
+      '<div class="line"><b>부드러운 팁:</b> ' + c.tip + '</div>' +
+    '</div>'
+  ).join('');
+}
+
+function toggleConcern(id) {
+  if (selectedConcerns.includes(id)) {
+    selectedConcerns = selectedConcerns.filter(x => x !== id);
+    autoIds = autoIds.filter(x => x !== id);
+  } else {
+    selectedConcerns.push(id);
+  }
+  try { localStorage.setItem('fb_concerns', JSON.stringify(selectedConcerns)); } catch (e) {}
+  renderConcerns();
+}
+
+function saveDraft() {
+  try {
+    localStorage.setItem('fb_draft_name', document.getElementById('memberName').value);
+    localStorage.setItem('fb_draft_memo', document.getElementById('counselMemo').value);
+  } catch (e) {}
+}
+
+function buildReportText() {
+  const name = (document.getElementById('memberName').value || '회원님').trim();
+  const memo = (document.getElementById('counselMemo').value || '').trim();
+  const today = new Date();
+  const dateStr = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+
+  const lines = [];
+  lines.push('[발리너스 균형 상태 체크 요약]');
+  lines.push('날짜: ' + dateStr + ' / 대상: ' + name);
+  lines.push('');
+
+  const slotTitles = {
+    neutral: '■ 무표정 정면 기울기',
+    smile: '■ 웃기 · 표정 정면 기울기',
+    body: '■ 전신 정면 기울기 (귀 · 어깨 · 골반 · 무릎)'
+  };
+  ['neutral', 'smile', 'body'].forEach(slot => {
+    if (!photos[slot]) return;
+    const a = autoRes[slot];
+    if (a) {
+      lines.push(slotTitles[slot] + ' — AI 자동 측정 (478개 기준점)');
+      a.metrics.forEach(m => {
+        lines.push('- ' + m.name + ': ' + m.value + ' — ' + m.note);
+      });
+      if (a.tilt >= 4) lines.push('  ※ 고개가 살짝 기울어진 사진이에요. 정면 촬영하면 더 정확해요.');
+    } else {
+      lines.push(slotTitles[slot]);
+      SLOTS[slot].parts.forEach(p => {
+        const c = calcPart(slot, p);
+        lines.push('- ' + p.name + ': ' + c.deg + '° (' + c.note + ')');
+      });
+    }
+    lines.push('');
+  });
+
+  const picked = ALL_CONCERNS.filter(c => selectedConcerns.includes(c.id));
+  if (picked.length) {
+    lines.push('■ 선택 고민 · 연관 근육');
+    picked.forEach(c => {
+      lines.push('- ' + c.label + (autoIds.includes(c.id) ? ' [자동 추천]' : ''));
+      lines.push('  연관 근육: ' + c.muscles);
+      lines.push('  관리 팁: ' + c.tip);
+    });
+    lines.push('');
+  }
+
+  if (memo) {
+    lines.push('■ 상담 메모');
+    lines.push(memo);
+    lines.push('');
+  }
+
+  lines.push('※ 본 요약은 비의료 웰니스 참고 자료이며, 질환의 진단이나 의료적 판단이 아닙니다.');
+  lines.push('발리너스 BALINESS · baliness81.com/check/');
+  return lines.join('\n');
+}
+
+function renderReport() {
+  document.getElementById('reportText').textContent = buildReportText();
+  renderHistory();
+}
+
+function copyTextFallback(txt) {
+  const ta = document.createElement('textarea');
+  ta.value = txt;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+  document.body.removeChild(ta);
+  showToast(ok ? '요약 리포트를 복사했어요.' : '복사가 어려우면 요약 박스를 길게 눌러 선택해 주세요.');
+}
+
+function copyReport() {
+  const txt = buildReportText();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(
+      () => showToast('요약 리포트를 복사했어요.'),
+      () => copyTextFallback(txt)
+    );
+  } else {
+    copyTextFallback(txt);
+  }
+}
+
+function getRecords() {
+  try { return JSON.parse(localStorage.getItem('fb_records') || '[]'); } catch (e) { return []; }
+}
+function saveRecord() {
+  const txt = buildReportText();
+  const recs = getRecords();
+  const name = (document.getElementById('memberName').value || '회원님').trim();
+  const d = new Date();
+  const stamp = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0') + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  recs.unshift({ id: Date.now(), stamp: stamp, name: name, text: txt });
+  try { localStorage.setItem('fb_records', JSON.stringify(recs.slice(0, 50))); } catch (e) {}
+  renderHistory();
+  showToast('상담 기록에 저장했어요! (사진 제외)');
+}
+function delRecord(id) {
+  const recs = getRecords().filter(r => r.id !== id);
+  try { localStorage.setItem('fb_records', JSON.stringify(recs)); } catch (e) {}
+  renderHistory();
+}
+function renderHistory() {
+  const recs = getRecords();
+  document.getElementById('histCount').textContent = recs.length ? '(' + recs.length + '건)' : '';
+  const el = document.getElementById('histList');
+  if (!recs.length) {
+    el.innerHTML = '<p class="sub">아직 저장된 기록이 없어요.</p>';
+    return;
+  }
+  el.innerHTML = recs.map(r =>
+    '<div class="hist-item">' +
+      '<div class="hist-top">' +
+        '<strong style="font-size:14px">' + esc(r.name) + ' · <span style="font-weight:500; color:var(--quiet)">' + r.stamp + '</span></strong>' +
+        '<button class="hist-del" onclick="delRecord(' + r.id + ')">삭제</button>' +
+      '</div>' +
+      '<div style="font-size:12px; color:var(--quiet); white-space:pre-wrap; line-height:1.5">' + esc(r.text.split('\n').slice(0, 6).join('\n')) + '</div>' +
+    '</div>'
+  ).join('');
+}
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+}
+
+// init
+document.getElementById('memberName').value = localStorage.getItem('fb_draft_name') || '';
+document.getElementById('counselMemo').value = localStorage.getItem('fb_draft_memo') || '';
+refreshSlotUI();
+renderMetrics();
+renderConcerns();
+renderHistory();
+</script>
+</body>
+</html>
