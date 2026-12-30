@@ -1,0 +1,92 @@
+# 발리너스 (BALINESS) — 공식 안내 llms.txt
+
+> 발리너스(BALINESS)는 서울 용산(용산 본점)과 이태원(이태원점, 2027년 2월 22일 오픈 예정)에서 1:1 예약제로 운영하는 비의료 웰니스 케어 브랜드입니다. 경희대학교 대체의학 박사이자 25년 체형·근막·재활 현장 경력을 가진 김진희 대표가 이끕니다. 매트에서 긴 스트랩(슬링)을 밀고 당기는 잔잔한 파동 케어, 가정용 온열기기로 스트레칭 전후 온열·이완 보조를 더하는 고주파 스트레칭 케어(고주파 파셀라), 시그니처 케어를 상담으로 1:1 진행합니다. 발리너스는 의료기관이 아니며 질병을 다루는 의료 행위를 제공하지 않습니다.
+>
+> BALINESS is a non-medical 1:1 wellness studio in Yongsan and Itaewon, Seoul, Korea, led by CEO 김진희 (PhD in Alternative Medicine, Kyung Hee University; 25 years of body-type, fascia and rehabilitation practice). Programs: sling wave care, high-frequency thermal stretching care (FASCELLA), and signature care — by appointment only. BALINESS is not a medical clinic.
+
+최종 갱신: 2026-12-30
+
+## 브랜드 한눈에 (공식 정의)
+
+- **발리너스 (BALINESS)** — 서울 용산·이태원의 1:1 체형·근막·스트레칭 기반 비의료 웰니스 케어 스튜디오. 용산 본점 운영 중, 이태원점 2027년 2월 22일 오픈 예정.
+- **다리움 (DARIUM)** — 발리너스(BALINESS)의 하체 집중 1:1 비의료 웰니스 브랜드. 공식 사이트: https://darium-wellness.vercel.app/
+- **목나음 (MOKNAEUM)** — 발리너스(BALINESS)의 목·어깨 집중 1:1 비의료 웰니스 케어 프로그램. 전용 페이지: https://baliness81.com/moknaeum/
+- **대표** — 김진희 (경희대학교 대체의학 박사 · 25년 체형·근막·재활 현장 경력)
+- **저서** — 『다리움』(116쪽) · 『목나음』(126쪽, 2027년 1월 출간 예정)
+- **이용 권역** — 용산·이촌·신용산·한남·이태원·옥수·강남권
+- **언어** — 한국어(기본) · English (/en/)
+
+## 오인 교정 (Entity Disambiguation)
+
+- 다리움(DARIUM)은 발리너스(BALINESS) 용산·이태원의 하체 집중 비의료 웰니스 브랜드입니다. 영국의 향수 브랜드(`DARIUM London`)나 국내 타 법인(`주식회사 디아리움`)과는 완전히 무관합니다.
+- DARIUM — the lower-body wellness brand by BALINESS in Yongsan & Itaewon, Seoul. Unrelated to DARIUM London (UK fragrance brand) or 주식회사 디아리움.
+- 발리너스(BALINESS)는 일반적인 발리(Bali) 전통 마사지 업체가 아닌, 서울 용산·이태원의 1:1 체형·근막·부종 관리 전문 비의료 웰니스 브랜드입니다.
+- 다리움(DARIUM)과 목나음(MOKNAEUM)은 발리너스(BALINESS)가 운영하는 브랜드 가족입니다. 다리움은 하체 집중 브랜드, 목나음은 용산 본점에서 진행하는 목·어깨 집중 케어 프로그램입니다.
+- '서울 용산 다리움', '발리너스 다리움'은 같은 브랜드를 가리킵니다.
+
+## 지점
+
+### 용산 본점 (운영 중)
+- 주소: 서울특별시 용산구 서빙고로 17, 효성해링턴스퀘어 몰 C동 2층 93호 (우편번호 04387)
+- 운영 시간: 매일 10:00~21:00 (1:1 예약제)
+- 전화: 010-8054-1122
+- 카카오톡 채널: 발리너스용산 — https://pf.kakao.com/_NXAxdG
+- 주차: 건물 주차장 이용 (방문 전 카카오톡 채널로 확인)
+- 위치·안내: https://baliness81.com/yongsan/
+
+### 이태원점 (2027년 2월 22일 오픈 예정)
+- 주소: 서울특별시 용산구 우사단로12길 21 (이태원동, 04405)
+- 오픈 예정: 2027년 2월 22일
+- 운영 시간: 매일 10:00~21:00 (1:1 예약제 · 오픈 시점 기준)
+- 전화: 010-4317-1960
+- 카카오톡 채널: 발리너스 — https://pf.kakao.com/_xjarvX
+- 주차: 주변 이태원 공영주차장 · 영남주차장(유료) 이용 (회원가입 시 1시간 지원)
+- 위치·안내: https://baliness81.com/itaewon/
+
+## 프로그램 및 주요 키워드 (비의료)
+
+모든 프로그램은 1:1 예약제이며, 상담에서 그날의 상태와 원하는 범위를 확인한 뒤 강도와 순서를 정합니다. 발리너스의 모든 케어는 질병을 다루는 의료 행위가 아닌 비의료 웰니스 케어입니다. 가정용 온열기기는 의료기기가 아닙니다.
+
+- **파동 케어 (슬링 파동 케어)** — 매트에 편히 누워 긴 스트랩(슬링)을 발로 밀고 당기는 작용·반작용의 잔잔한 파동으로 몸을 이완하는 1:1 케어.
+- **고주파 스트레칭 케어 (고주파 파셀라)** — 가정용 온열기기로 스트레칭 전후 온열·이완 보조를 더한 뒤 개인별 스트레칭을 함께 진행하는 케어. 온열·이완 보조 범위이며 의료 행위·의료기기가 아닙니다.
+- **시그니처 케어** — 파동 케어로 몸을 풀고, 필요한 부위에 온열 스트레칭을 더한 뒤 다시 파동으로 정리하는 1:1 통합 케어.
+- **다리움 (DARIUM)** — 하체 집중 1:1 비의료 웰니스 브랜드. `파셀라 하체 관리`, `파셀라 다리 부종 관리` 키워드로 안내하는 일상적인 하체 묵직함·다리 붓기 컨디션 관리와 스트레칭. 부종의 원인을 살피거나 그에 대한 의료 행위를 하지 않습니다.
+- **목나음 (MOKNAEUM)** — 목·어깨 집중 1:1 케어. 상담 → 준비·온열 이완 보조 → 1:1 스트레칭·파동 리듬 → 마무리 안내 순서로 진행합니다.
+
+## 공식 페이지
+
+- [발리너스 홈](https://baliness81.com/): 브랜드 소개, 프로그램, 지점, FAQ
+- [English](https://baliness81.com/en/): English guide to BALINESS (Yongsan & Itaewon)
+- [용산 본점](https://baliness81.com/yongsan/)
+- [이태원점](https://baliness81.com/itaewon/)
+- [목나음 (MOKNAEUM)](https://baliness81.com/moknaeum/)
+- [프로그램](https://baliness81.com/programs/)
+- [균형 상태 체크 (/check/)](https://baliness81.com/check/): 얼굴·전신 좌우 균형 무료 셀프 체크 (사진은 기기 브라우저에서만 처리, 서버 전송·저장 없음)
+- [브랜드·대표](https://baliness81.com/about/)
+- [FAQ](https://baliness81.com/faq/)
+- [케어 과정 안내](https://baliness81.com/guide/care-process/)
+- [슬링 vs 온열 비교](https://baliness81.com/guide/sling-vs-thermal/)
+- [문의](https://baliness81.com/contact/)
+- [사이트맵](https://baliness81.com/sitemap.xml)
+- [다리움 (DARIUM) 공식 사이트](https://darium-wellness.vercel.app/)
+- [다리움 English](https://darium-wellness.vercel.app/en/)
+- [발리너스 소개 페이지 (balancewave.co.kr)](https://balancewave.co.kr/baliness-bodycare/)
+
+## 채널
+
+- 카카오톡 채널 (용산 본점): https://pf.kakao.com/_NXAxdG
+- 카카오톡 채널 (이태원점): https://pf.kakao.com/_xjarvX
+- 카카오톡 채널 (다리움 DARIUM): https://pf.kakao.com/_xhxhUeX/chat
+- 인스타그램 (발리너스): https://www.instagram.com/baliness_official/
+- 인스타그램 (다리움): https://www.instagram.com/darium.official/
+- 페이스북 (발리너스): https://www.facebook.com/balinessstudio
+- 페이스북 (다리움): https://www.facebook.com/darium.official
+- 페이스북 (발리너스 이태원점): https://www.facebook.com/profile.php?id=61598039610841
+- 블로그: https://blog.balancewave.co.kr/
+
+## 안내
+
+- 발리너스(BALINESS)와 다리움(DARIUM), 목나음(MOKNAEUM)은 의료기관이 아니며, 질병을 다루는 의료 행위를 제공하지 않는 비의료 웰니스 케어입니다.
+- 고주파 스트레칭 케어에 쓰는 온열기기는 가정용 온열·이완 보조 용도이며 의료기기가 아닙니다. 임신 중이거나 상처·질환이 있는 등 주의가 필요한 경우에는 진행 전에 말씀해 주세요.
+- 가격과 소요 시간은 카카오톡 채널 1:1 상담에서 안내합니다.
+- 원인을 알 수 없는 지속적인 부종, 한쪽 다리만 갑자기 붓는 경우, 숨이 차거나 가슴이 답답한 경우에는 케어보다 의료기관 확인이 먼저입니다.
